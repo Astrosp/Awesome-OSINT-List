@@ -1197,6 +1197,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Telegram Group: Find Telegram Channels, Bots & Groups](https://www.telegram-group.com/en/) - Telegram Channels, Groups, and Bots.
 - [TelegramDB.org](https://telegramdb.org/) - TelegramDB is a service that allows you to search for channels, groups and their members.
 - [Global Telegram Database](https://t.me/s/privatelinks) - Telegram Database: channels, groups and users.
+- [Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap) - Paid Apify actor that exports public channel posts with views, reactions and media to JSON, without a Telegram account.
 
 <br>
 
