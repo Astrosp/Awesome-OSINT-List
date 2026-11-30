@@ -1226,12 +1226,12 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Hashtags for Likes](https://hashtagsforlikes.co/) - Tool for finding the best hashtags for TikTok posts.
 - [HypeAuditor](https://hypeauditor.com/) - Tool for analyzing the authenticity of TikTok influencers.
 - [Influence Grid](https://www.influencegrid.com/) - Tool for finding TikTok influencers.
-- [InstaFollowers](https://www.instafollowers.co/) - Tool for finding TikTok user IDs.
 - [Mavekite.com](https://mavekite.com/) - Tool for managing and analyzing TikTok campaigns.
 - [OSINT Combine TikTok Quick Search](https://osintcombine.com/) - Quick search tool for TikTok profiles.
 - [Savefrom.net](https://savefrom.net/) - Tool for downloading TikTok videos.
 - [Snaptik.app](https://snaptik.app/) - Tool for downloading TikTok videos.
 - [Socid_extractor](https://github.com/soxoj/socid-extractor) - Tool for extracting social media IDs.
+- [TKMetrics](https://tkmetrics.com/) - Tool for viewing public TikTok creator stats, hashtag trends and earnings estimates.
 - [Tikbuddy](https://tikbuddy.com/) - Tool for analyzing TikTok profiles and content.
 - [TikTok API](https://developers.tiktok.com/) - API for interacting with TikTok.
 - [TikTok Creative Center Statistics](https://www.tiktok.com/business/creativecenter) - Tool for finding trending hashtags and content on TikTok.
