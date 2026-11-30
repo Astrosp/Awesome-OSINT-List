@@ -1690,6 +1690,7 @@ custom made google search engine for perticular fields
 - [Whoxy](https://www.whoxy.com/) - Whoxy domain search engine.
 - [Whois History](https://osint.sh/whoishistory/) - Lets you see all the historical WHOIS records of a domain name.
 - [Karma.Domains WHOIS Lookup](https://karma.domains/en/whois-lookup/) - Free WHOIS lookup (no signup, 10 domains/day) showing registration dates, status and contacts in readable tables; companion free DNS lookup at karma.domains/en/dns-lookup/.
+- [NameOcean Whois Lookup](https://nameocean.net/whois/) - Free WHOIS and RDAP lookup for any TLD, with registrar, dates, status and nameservers; no account needed.
 
 <br>
 
