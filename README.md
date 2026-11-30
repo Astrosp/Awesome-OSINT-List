@@ -23,11 +23,17 @@ A curated list of OSINT tools and resources for penetration testing, reverse sea
     <img src="/assets/Images/zapply_apply.png" alt="Apply to jobs in seconds with Zapply." width="800">
   </a>
   <br><br>
-  <b>Explore Zapply’s website and check out:</b><br>
-  Our Chrome extension, which autofills job applications in seconds.<br>
-  A dedicated job board featuring the latest openings across various roles.<br>
-  User accounts with multiple profiles for different resume types and roles.<br>
-  Job application tracking with streaks and commitment awards.<br><br>
+  <b>Explore Zapply’s website and check out:</b>
+</div>
+
+<ul>
+  <li>Our Chrome extension, which autofills job applications in seconds.</li>
+  <li>A dedicated job board featuring the latest openings across various roles.</li>
+  <li>User accounts with multiple profiles for different resume types and roles.</li>
+  <li>Job application tracking with streaks and commitment awards.</li>
+</ul>
+
+<div align="center">
   Experience an advanced career journey with us! 🚀
   <br><br>
   <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-astrosp">
@@ -541,7 +547,6 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [AnonAddy](https://anonaddy.com/) - Anonymous Email Forwarding Create Unlimited Email Aliases For Free and best part it's open source.
 - [SimpleLogin](https://simplelogin.io/) - Receive and send emails anonymously.
 - [MailDrop](https://maildrop.cc/) - Save your inbox from spam. Use Maildrop when you don't want to give out your real address No signup required - Maildrop is free for anyone to use when you need a quick, disposable email address.
-- [Tempboxy](https://tempboxy.com/) - Free receive-only .com and .edu.pl temporary email inbox with automatic OTP extraction, tracker-pixel detection, and a keyless REST API.
 - [Send text free](https://globfone.com/send-text/) - Send text online without worrying about phone bills. Free SMS to hundreds of GSM operators worldwide.
 - [Free Fax](https://faxzero.com/) - Send faxes for free to anywhere in the U.S. and Canada Or, Send an International Fax.
 - [Receive-sms-now.com](http://receive-sms-now.com/) - Free temporary phone numbers for SMS verification.
@@ -1711,7 +1716,6 @@ custom made google search engine for perticular fields
 - [IPLeak](https://ipleak.net/) - Check your browser for IP, DNS, WebRTC, and torrent address leaks.
 - [Robtex](https://www.robtex.com) - Robtex is used for various kinds of research of IP numbers, Domain names, etc.
 - [Wappalyzer](https://www.wappalyzer.com/lookup/) - Instantly reveal the technology stack of any website, such as CMS, ecommerce platform or payment processor, as well as company and contact details.
-- [Postmaster of Puppets](https://postmasterofpuppets.com/) - Checks a domain's MX, SPF, DKIM and DMARC records and says whether anyone can send email as it.
 - [photon](https://pypi.org/project/photon/) - Incredibly fast crawler designed for OSINT.
 - [Technology Lookup](https://osint.sh/stack/) - Technology stack checker tool. Check out the technologies used on any website.
 - [BuiltWith Technology Lookup](https://builtwith.com/) - Find out what websites are Built With.
@@ -2247,7 +2251,6 @@ custom made google search engine for perticular fields
 - [BoatInfoWorld](https://www.boatinfoworld.com/) - US Coast Guard vessel documentation and boat registration database.
 - [Street Name Changes](https://stevemorse.org/census/changes.html) - Historical reference guide to American street and thoroughfare name changes.
 - [Brooklyn Genealogy](http://bklyn-genealogy-info.stevemorse.org/index.html) - Historical directories, census, and vital records for Brooklyn, New York.
-- [H1DR4 Incident Map](https://h1dr4.dev/map) - Free map of Police.uk incident records for England and Wales, with approximate locations and coverage that varies by force and month.
 - [Little Rock AR Crime Search](https://b2.caspio.com/dp.asp?AppKey=88321000961d92fc4ed343f38a0e) - Crime incident, report, and arrest database for Little Rock, Arkansas.
 - [New England Facts](https://newenglandfacts.com/) - Regional public records, demographics, and historical statistics for New England.
 - [Michigan State Records](https://michigan.staterecords.org/) - Public records directory for Michigan court, criminal, and vital documents.
