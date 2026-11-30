@@ -2298,6 +2298,7 @@ custom made google search engine for perticular fields
 - [FederalRegister.gov](https://www.federalregister.gov/) - Official journal of the US federal government.
 - [USAspending.gov](https://www.usaspending.gov/) - Official source for spending data for the US Government.
 - [CapitolBids](https://capitolbids.com/) - Search US federal contract notices from SAM.gov with USAspending award amounts and agency and supplier pages.
+- [Edgrapi](https://edgrapi.com/) - US government and SEC records as JSON via API or MCP server: SAM.gov contracts, USAspending awards, grants, House trades, lobbying and EDGAR filings.
 - [GovInfo.gov](https://www.govinfo.gov/) - Official publications from all three branches of the Federal Government.
 - [SEC EDGAR](https://www.sec.gov/edgar/searchedgar/companysearch.html) - Search company filings with the US Securities and Exchange Commission.
 - [OpenSecrets](https://www.opensecrets.org/) - Money in politics and lobbying data.
