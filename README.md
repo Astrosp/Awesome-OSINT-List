@@ -5,6 +5,8 @@
 A curated list of OSINT tools and resources for penetration testing, reverse searching, red team operations, information gathering, bug bounty, and cyber intelligence in a single file.
 </p>
 
+---
+
 <!--SPONSOR-->
 <div align="center">
   <a href="https://webvetted.com/awesome-osint?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome-osint1">
@@ -22,26 +24,26 @@ A curated list of OSINT tools and resources for penetration testing, reverse sea
   <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-astrosp">
     <img src="/assets/Images/zapply_apply.png" alt="Apply to jobs in seconds with Zapply." width="800">
   </a>
-  <br><br>
-  <b>Explore Zapply’s website and check out:</b>
 </div>
 
-<ul>
-  <li>Our Chrome extension, which autofills job applications in seconds.</li>
-  <li>A dedicated job board featuring the latest openings across various roles.</li>
-  <li>User accounts with multiple profiles for different resume types and roles.</li>
-  <li>Job application tracking with streaks and commitment awards.</li>
-</ul>
+Explore Zapply’s website and check out:
+
+- Our Chrome extension, which autofills job applications in seconds.
+- A dedicated job board featuring the latest openings across various roles.
+- User accounts with multiple profiles for different resume types and roles.
+- Job application tracking with streaks and commitment awards.
+
+Experience an advanced career journey with us! 🚀
 
 <div align="center">
-  Experience an advanced career journey with us! 🚀
-  <br><br>
   <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-astrosp">
-    <img src="/assets/Images/zapply_get_started.png" alt="Visit Zapply" width="700">
+    <img src="/assets/Images/zapply_get_started.png" alt="Visit Zapply" width="600">
   </a>
   <br>
   <sub>Sponsored by Zapply</sub>
 </div>
+
+---
 
 ## Index
 
