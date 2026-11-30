@@ -664,6 +664,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [StegOnline](https://stegonline.georgeom.net/upload) - A web-based, enhanced and open-source port of StegSolve. Upload any image file, and the relevant options will be displayed.
 - [Tor2web](https://www.tor2web.org/) - Allows internet users to access Tor onion services through standard web browsers.
 - [TrickyBird](https://trickybird.com/) - Free web proxy allowing instant browsing without installing software or creating an account.
+- [Kage](https://gitlab.com/YKupriyanov/Kage) - Native macOS menu bar network shield with TLS SNI splitting, DNS-over-TLS, ARP MITM detection, and a 9-feed threat sinkhole.
 
 <br>
 
@@ -674,6 +675,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Signal](https://signal.org/) - Signal is a simple, powerful, and secure messenger like whatsapp but opensource.
 - [Element](https://element.io/) - Secure communication and collaboration.
 - [Briar](https://briarproject.org/) - Peer-to-peer encrypted messaging and forums.
+- [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Zero-storage RAM-only peer-to-peer messenger routing encrypted 1000-byte packets over the BitTorrent DHT swarm with 20-second memory overwrite.
 - [Jami.net](https://jami.net/) - Share, freely and privately.
 - [Jitsi Meet](https://meet.jit.si/) - Start and join meetings for free No account needed.
 - [Rocket.Chat](https://rocket.chat/) - We use communication platforms on a daily basis to collaborate with colleagues, other companies, customers and communities. Most of them give you very little in terms of control and customizations; except Rocket.Chat.
@@ -2583,6 +2585,7 @@ custom made google search engine for perticular fields
 - [Objection](https://github.com/sensepost/objection) - Runtime mobile exploration toolkit powered by Frida.
 - [APKTool](https://ibotpeaches.github.io/Apktool/) - Tool for reverse engineering Android APK files.
 - [Jadx](https://github.com/skylot/jadx) - Dex to Java decompiler for Android applications.
+- [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Rootless Android and HyperOS debloater and background firewall using AppOps and BPF network isolation without occupying the VPN slot.
 
 ### Reporting & Collaboration
 
