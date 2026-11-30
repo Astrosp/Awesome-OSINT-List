@@ -800,6 +800,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Global Threat Map](https://globalthreatmap.up.railway.app/) - Real-time visualization of global cyber threats.
 - [STIX Viewer](https://stix-viewer.threatlandscape.io/) - An online free STIX threat intelligence viewer and visualizer.
 - [OffSeq Mirage Feed](https://feeds.offseq.com/) - Free daily attacker IPs, payload and C2 URLs, malware hashes and exploited CVEs from a honeypot fleet, with an IP lookup; plain lists, CSV, STIX 2.1 and MISP, CC BY 4.0.
+- [IPWHOIS.net Blacklist](https://ipwhois.net/blacklist) - Community IP blacklist built from Fail2Ban reports, honeypots and public feeds, with a free API.
 
 <br>
 
