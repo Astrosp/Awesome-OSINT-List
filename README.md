@@ -284,6 +284,7 @@ Data Leak, scam, username, domain, social
 
 ### AI Detection & Verification
 
+- [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector) - Free browser check, no sign-up, that estimates how much of an English text (50+ words) reads as AI-written, with per-segment scores.
 - [r/RealOrAI](https://www.reddit.com/r/RealOrAI/) - Reddit community for detecting AI-generated content.
 - [SlopTotal](https://sloptotal.com/) - Open-source AI text detector that runs 23 detection engines on pasted text, a URL or a document and shows each engine's score. Can also be self-hosted.
 
