@@ -2338,6 +2338,7 @@ custom made google search engine for perticular fields
 - [Worcester MA Employee Gross Pay](https://c0acu481.caspio.com/dp/e0536000108787410ed749fdb240) - City of Worcester, Massachusetts gross annual municipal employee earnings.
 - [Insider Express (Canada)](https://insiderexpress.ca/) - Canadian public filings cross-linked by person and company: SEDI insider trades, MP and senator disclosed holdings, federal lobbying, political donations, and federal contracts and grants (free to read, a free account is required after a few pages).
 - [Cryptome / WikiLeaks](https://cryptome.org/) - Searchable archive and documentation library from WikiLeaks and Cryptome.
+- [CongressScan](https://congressscan.com/) - Stock trades disclosed by members of Congress and executive-branch officials under the STOCK Act, each linked to its filing.
 
 <br>
 
