@@ -2272,6 +2272,7 @@ custom made google search engine for perticular fields
 - [Katrina Spending Search](https://b2.caspio.com/dp/a4321000cb4905373d1946e5b33f) - Federal spending and public contract database for Hurricane Katrina recovery.
 - [AR College University 2017 Salaries](https://b2.caspio.com/dp.asp?AppKey=883210005c5e51279b424364aab2) - Public payroll records for Arkansas higher education faculty and staff.
 - [The Weapons ID Database](http://www.smallarmssurvey.org/weapons-and-markets/tools/weapons-id-database.html) - Small Arms Survey reference tool for identifying illicit weapons and ammunition.
+- [RestoSignals Liquor License Lookup](https://restosignals.com/liquor-license-lookup/) - Free US liquor-license search in official state records by business name, owner, address or license number, with status and expiry.
 
 <br>
 
