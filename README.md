@@ -2120,6 +2120,7 @@ custom made google search engine for perticular fields
 - [CoVi Analytics](https://www.covianalytics.com/) - At CoVi Analytics, we create easy-to-use tools (Apps) specifically for the operations team to help streamline operations, enhance efficiency, and empower growth through tech-driven solutions that simplify business activities, automate operations and deliver greater insights.
 - [Search Our PPP Loan Database](https://ppp.directory/search) - PPP loan database search.
 - [Search for Investment Fund Documents](https://www.sedar.com/search/search_form_mf_en.htm) - File, disclose and search for issuer information in Canada’s capital markets.
+- [InsiderScanner](https://insidertradingscanner.com/) - Insider purchases and sales reported on SEC Form 4 by officers, directors and 10% owners, searchable by company or insider.
 
 <br>
 
