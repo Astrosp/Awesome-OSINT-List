@@ -2120,6 +2120,7 @@ custom made google search engine for perticular fields
 - [CoVi Analytics](https://www.covianalytics.com/) - At CoVi Analytics, we create easy-to-use tools (Apps) specifically for the operations team to help streamline operations, enhance efficiency, and empower growth through tech-driven solutions that simplify business activities, automate operations and deliver greater insights.
 - [Search Our PPP Loan Database](https://ppp.directory/search) - PPP loan database search.
 - [Search for Investment Fund Documents](https://www.sedar.com/search/search_form_mf_en.htm) - File, disclose and search for issuer information in Canada’s capital markets.
+- [Intelliacore](https://intelliacore.fr/en/) - Fraud intelligence platform for IBAN validation (11 bank directories), lookalike domains, 7-chain crypto screening, and zero-disk PDF invoice checks.
 
 <br>
 
