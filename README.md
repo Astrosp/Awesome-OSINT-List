@@ -445,6 +445,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Google Cached Pages of Any Website](https://cachedview.com/) - The Google Cache Browser for any page on Internet.
 - [CurlShot](https://curlshot.com) - Capture a full-page screenshot or PDF of any URL as it looks now, rendered in a real Chromium browser; free web tool with no account, plus an API (100 free captures/month, paid plans).
 - [Oldweb.today](http://oldweb.today/) - See old web browser.
+- [TDF (Tree Document Format)](https://github.com/DO-SAY-GO/tdf) - Captures live web pages into portable offline .tdf archives for investigations and evidence preservation (Tree Player free; Tree Grower paid).
 - [Unpaywall](https://unpaywall.org/products/extension) - Read research papers for free paywall on millions of peer-reviewed journal articles. It's fast, free, and legal.
 - [DeepL](https://www.deepl.com/translator) - DeepL translate.
 - [Project CSV](https://projectcsv.github.io/) - View/modify csv files.
