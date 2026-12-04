@@ -233,6 +233,7 @@ Data Leak, scam, username, domain, social
 - [Prospeo](https://prospeo.io/) - Find business email addresses for outreach, find mobile, domain search, email verifier.
 - [RepoAnalyzer](https://repoanalyzer.site/) - Discover authentic blockchain projects through comprehensive analysis of on-chain data, GitHub activity, and community engagement.
 - [Reverse Contact](https://www.reversecontact.com/) - Find real-time contact and company data from an email address.
+- [Max Intel](https://maxintel.org) - Free online OSINT tools and how-to guides for username, email, phone, domain, image and geolocation research.
 
 <br>
 
