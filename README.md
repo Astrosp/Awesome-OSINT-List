@@ -2414,6 +2414,7 @@ custom made google search engine for perticular fields
 - [Brave Browser](https://brave.com/) - Privacy-focused browser with built-in ad blocking.
 - [Mullvad Browser](https://mullvad.net/en/browser) - Privacy-focused browser developed with Tor Project.
 - [Firefox Focus](https://www.mozilla.org/en-US/firefox/browsers/mobile/focus/) - Privacy-focused mobile browser.
+- [Donut Browser](https://donutbrowser.com/) - Anti-detect desktop browser that gives each profile its own fingerprint, cookies and proxy, to keep research personas apart.
 
 <br>
 
