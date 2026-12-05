@@ -942,6 +942,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [sherlockeye](https://www.sherlockeye.io) - Search for any email across 400+ sources in seconds.
 - [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Email — Instantly.
 - [Findemail.io](https://findemail.io/) - Find verified business and corporate email addresses for any company.
+- [Veille](https://www.veille.io/) - API to validate emails, domains, IPs, phone numbers, VAT numbers and IBANs, flagging disposable email providers.
 
 <br>
 
