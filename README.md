@@ -2160,6 +2160,7 @@ custom made google search engine for perticular fields
 - [FL Energy Money in Politics](https://b2.caspio.com/dp.asp?AppKey=c73210001174b8c2a8d444768f5c) - FL Energy Money in Politics OSINT tool and resource.
 - [ValidFleetList (unknown Sail Boat database)](https://c0eru285.caspio.com/dp/0dc330002829dcc1ad864b5bb094) - ValidFleetList (unknown Sail Boat database) OSINT tool and resource.
 - [Viking Rifle Series Shooter Live Results](https://vikingrifleseries.caspio.com/dp/c8ac5000f29041f935cf42b6a641) - Viking Rifle Series Shooter Live Results OSINT tool and resource.
+- [Plainprobe Company Registry Lookup](https://apify.com/plainprobe/company-registry-lookup) - Paid API returning company records from official registers of France, Norway, Finland and Estonia by number, name or LEI.
 
 <br>
 
