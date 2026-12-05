@@ -294,6 +294,7 @@ Data Leak, scam, username, domain, social
 
 - [r/RealOrAI](https://www.reddit.com/r/RealOrAI/) - Reddit community for detecting AI-generated content.
 - [SlopTotal](https://sloptotal.com/) - Open-source AI text detector that runs 23 detection engines on pasted text, a URL or a document and shows each engine's score. Can also be self-hosted.
+- [NotPeople Invisible Character Detector](https://notpeople.ai/invisible-character-detector) - Finds zero-width characters, Unicode tag characters and look-alike letters in pasted text; runs in the browser.
 
 ### AI Model Repository & Tools
 
@@ -1053,6 +1054,10 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Xquik](https://xquik.com/) - X (Twitter) data extraction platform for tweet search, user lookup, follower/following lists, engagement metrics, account monitoring, and trending topics. REST API with 40+ endpoints.
 - [Nitter Instances](https://github.com/zedeus/nitter/wiki/Instances) - List of alternative Twitter front-end instances for privacy.
 - [FollowerWonk](https://followerwonk.com/) - Twitter analytics tool to search bios and analyze followers.
+- [NotPeople X Advanced Search Builder](https://notpeople.ai/x-advanced-search) - Builds an X search query from words, accounts, engagement minimums, dates and filters, with a link to the results.
+- [NotPeople Thread Reader](https://notpeople.ai/thread-reader) - Unrolls an X thread from any of its posts into one page, exportable as text or Markdown. Free, no login.
+- [NotPeople Twitter Stats Checker](https://notpeople.ai/twitter-stats-checker) - Public stats for an X account: account age, average views and likes, engagement rate, posting frequency and active hours.
+- [NotPeople X Shadowban Checker](https://notpeople.ai/x-shadowban-checker) - Logged-out test of whether an X account is hidden from search, has replies deboosted or reach throttled.
 
 <br>
 
