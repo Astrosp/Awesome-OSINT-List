@@ -604,6 +604,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 ## Emulator
 
 - [Kasm](https://kasmweb.com/) - Streaming containerized apps and desktops to end-users. The Workspaces platform provides enterprise-class orchestration, data loss prevention, and web streaming technology to enable the delivery of containerized workloads to your browser.
+- [BrowserBox](https://browserbox.io/go/int-awesome-osint-list?to=evaluate) - Commercial self-hosted remote browser isolation (RBI) platform that streams a remote Chrome session with built-in Tor routing, DLP controls, and static flipbook session capture.
 - [Bluestacks](https://www.bluestacks.com/) - Android emulator.
 - [Genymotion](https://www.genymotion.com/) - Android Virtual Devices for all your team, project, development & testing needs.
 - [PrimeOS](https://www.primeos.in/) - PrimeOS, the ideal Android based OS for mobile games on PC/Laptop.
