@@ -1770,6 +1770,7 @@ custom made google search engine for perticular fields
 - [TriNetLayer](https://trinetlayer.com/) - Network layer analysis and IP intelligence.
 - [IPLoop](https://iploop.io) - Residential proxy platform (2M+ IPs, 195+ countries). Route OSINT recon through real residential IPs. Python SDK with 66 site presets.
 - [PendingDelete.net](https://pendingdelete.net/) - Free daily lists of expiring and pending-delete domains with registry-confirmed drop times, plus WHOIS and RDAP lookups. No sign-up required.
+- [part202-audit-lite](https://github.com/pjrpjr/part202-audit-lite) - Passive Python CLI auditing public `/ads.txt` and SSP `sellers.json` files for DOJ 28 CFR Part 202 programmatic supply-chain exposure.
 
 <br>
 
