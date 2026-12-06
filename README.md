@@ -1556,6 +1556,7 @@ custom made google search engine for perticular fields
 - [TrID](https://mark0.net/soft-trid-e.html) - File identifier based on binary signatures.
 - [File Signature Database](https://www.filesignatures.net/) - Database of file type signatures and headers.
 - [Filesec.io](https://filesec.io/) - Latest file extension security threats and information.
+- [Apps66 Image Metadata Inspector](https://apps66.com/image-metadata-inspector) - Browser-local EXIF, GPS, XMP, ComfyUI/SD prompt, and C2PA inspector and lossless JPEG/PNG/WebP metadata stripper with zero uploads.
 
 <br>
 
