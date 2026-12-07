@@ -2379,6 +2379,7 @@ custom made google search engine for perticular fields
 - [Solscan](https://solscan.io/) - Solana blockchain explorer.
 - [Polygonscan](https://polygonscan.com/) - Polygon blockchain explorer.
 - [BSCScan](https://bscscan.com/) - Binance Smart Chain explorer.
+- [ton-omniston-ai-guard](https://github.com/xgbtxy/ton-omniston-ai-guard) - Open-source TON Jetton security auditor, intermediate swap-hop screener, and pre-signature STON.fi Omniston RFQ risk guard (MCP server).
 
 <br>
 
