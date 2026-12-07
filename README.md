@@ -983,6 +983,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Infobel](https://www.infobel.com/) - International phone directory with reverse lookup.
 - [NumberGuru](https://www.numberguru.com/) - Free reverse phone lookup service.
 - [Reverse Australia](https://www.reverseaustralia.com/) - Australian phone number lookup.
+- [ProWebLook](https://proweblook.com/phone-number-validator) - Phone number validation (carrier, VoIP, line type across 190+ countries), WhatsApp presence verification, reverse caller ID, email verification, 62-DNSBL blacklist checking, and edge IP geolocation via web, REST API, and MCP server.
 - [Canada411](https://www.canada411.ca/) - Canadian phone and address directory.
 - [sherlockeye](https://www.sherlockeye.io) - Search for any phone across 100+ sources in seconds.
 - [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Phone — Instantly.
