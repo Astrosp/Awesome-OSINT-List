@@ -1735,6 +1735,7 @@ custom made google search engine for perticular fields
 - [dnsdumpster](https://dnsdumpster.com/) - DNSdumpster.com is a FREE domain research tool that can discover hosts related to a domain. Finding visible hosts from the attackers perspective is an important part of the security assessment process.
 - [IPVoid](https://www.ipvoid.com/) - IP address reputation and blacklist check.
 - [BOGON IP Score](https://bogon.com/tools/ip-score) - Checks a public IP address against reputation lists and distinguishes matches from inconclusive results.
+- [Orbit Security](https://github.com/CmfH009/Orbit-Security) - Passive DNS, DMARC/SPF, TLS, and dangling CNAME subdomain takeover auditor for external perimeter hygiene.
 - [Domain Codex](https://www.domaincodex.com/search.php) - Private investigation search, legal and case research, IP & Digital piracy..
 - [SimilarWeb](https://www.similarweb.com/) - SimilarWeb is a tool that estimates the total amount of traffic different websites get. It allows you to see competitors' top traffic sources, broken down into six major categories, including referring sites, social traffic, and top search keywords.
 - [IP search - Network Entity Reputation Database](https://nerd.cesnet.cz/nerd/ips/) - The NERD system gathers data about sources of cyber threats from a number of sources and builds a constantly-updated database of the known malicious network entities (currently only IP addresses).
