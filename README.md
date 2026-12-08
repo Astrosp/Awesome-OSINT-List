@@ -1769,6 +1769,7 @@ custom made google search engine for perticular fields
 - [CertGrep](https://certgrep.sh/) - SSL/TLS certificate search and monitoring.
 - [TriNetLayer](https://trinetlayer.com/) - Network layer analysis and IP intelligence.
 - [IPLoop](https://iploop.io) - Residential proxy platform (2M+ IPs, 195+ countries). Route OSINT recon through real residential IPs. Python SDK with 66 site presets.
+- [Torch Proxies](https://www.torchproxies.com/?utm_source=github-537300699&utm_medium=directory&utm_campaign=listings) - Residential and ISP proxies built for small teams.
 - [PendingDelete.net](https://pendingdelete.net/) - Free daily lists of expiring and pending-delete domains with registry-confirmed drop times, plus WHOIS and RDAP lookups. No sign-up required.
 
 <br>
