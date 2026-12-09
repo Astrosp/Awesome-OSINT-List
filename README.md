@@ -858,6 +858,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Free People Search](http://www.yasni.com/) - People search engine aggregating public directory and social records.
 - [xlek](https://xlek.com/) - USA Data Search Search Public Data Instantly.
 - [Ufind.name](https://ufind.name/) - Free people search.
+- [Proofile](https://proofile.ai/pro) - Public-data lookup by name, username, or email compiling verified social profiles, registries, and connection graphs (freemium).
 
 <br>
 
