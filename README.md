@@ -1073,6 +1073,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Youtube Comments Downloader](https://youtubecommentsdownloader.com/) - Effortlessly export comments from YouTube videos, live streams, shorts, and community posts. Perfect for YouTubers, social media managers, researchers [PAID].
 - [ActiveTK](https://www.activetk.jp/tools/yt-not-well-known) - Search for YouTube videos filtered by number of views or likes.
 - [youtubetranscript](https://youtubetranscript.com/) - Extremely fast free online service for converting YouTube videos to text. Not perfect quality, but quite acceptable and very fast.
+- [YouTube Transcript Scraper](https://apify.com/tidytools/youtube-transcript) - Bulk-exports timestamped YouTube transcripts with video metadata for videos, channels or playlists (paid Apify Actor).
 - [Voqusa](https://www.voqusa.com/) - Free web tool and Chrome extension that converts a public TikTok, YouTube Shorts or Instagram Reels link into a text transcript with timestamps; useful for quoting and archiving short-video claims.
 
 <br>
