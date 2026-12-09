@@ -222,6 +222,7 @@ Experience an advanced career journey with us! 🚀
 ## Basic OSINT
 
 Data Leak, scam, username, domain, social
+- [OLEG x402 Domain & Verification APIs](https://x402.fored.id/) - Zero-API-key x402 v2 & MCP endpoints for RDAP domain trust, DNS/SPF/DMARC/CAA, X.509/TLS certificate inspection, HTTP redirect chains, and GitHub repo health.
 - [Lampyre](https://lampyre.io/) - Data analysis & osint tool, obtain, visualize and analyze data in one place to see what other's can't.
 - [OffshoreLeaks](https://offshoreleaks.icij.org/) - Find out who's behind offshore companies.
 - [WorldWide OSINT Map](http://cybdetective.com/osintmap/) - Gather basic info around the world.
