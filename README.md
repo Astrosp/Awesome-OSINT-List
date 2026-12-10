@@ -2370,6 +2370,7 @@ custom made google search engine for perticular fields
 - [WalletExplorer](https://www.walletexplorer.com/) - Bitcoin wallet tracking and analysis.
 - [BTC Parser](https://btcparser.com/) - Bitcoin transaction analysis tool.
 - [Breadcrumbs](https://www.breadcrumbs.app/) - Blockchain investigation platform.
+- [Fenrir](https://www.usefenrir.com/) - Free browser-based crypto transaction tracer for Ethereum, L2s, Bitcoin, Solana and TRON.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels.
 - [Arkham Intelligence](https://www.arkhamintelligence.com/) - Crypto intelligence and entity tracking.
 - [Chainabuse](https://www.chainabuse.com/) - Report and search crypto scam addresses.
