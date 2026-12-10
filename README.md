@@ -931,6 +931,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Snov.io](https://snov.io/) - Find verified email addresses and automate email outreach.
 - [Clearout](https://clearout.io/) - Email validation and verification service.
 - [NeverBounce](https://neverbounce.com/) - Real-time email verification.
+- [ZeroBounce](https://www.zerobounce.net/) - Email validation API and bulk list cleaning that detects invalid, catch-all, disposable and spam trap addresses.
 - [MailTester](https://mailtester.com/) - Test if an email address exists.
 - [Verify-Email](https://verify-email.org/) - Check if an email address exists.
 - [Google Alerts for Emails](https://www.google.com/alerts) - Monitor when an email appears online.
