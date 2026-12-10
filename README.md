@@ -929,6 +929,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Crosslinked](https://github.com/m8sec/CrossLinked) - LinkedIn enumeration to extract employee names for email generation.
 - [Skymem](http://www.skymem.info/) - Find email addresses from companies.
 - [Snov.io](https://snov.io/) - Find verified email addresses and automate email outreach.
+- [FairValid](https://fairvalid.com/) - Verify email addresses through web, API or MCP; account required with 300 shared free monthly credits and paid usage.
 - [Clearout](https://clearout.io/) - Email validation and verification service.
 - [NeverBounce](https://neverbounce.com/) - Real-time email verification.
 - [MailTester](https://mailtester.com/) - Test if an email address exists.
