@@ -441,6 +441,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [WayBien](https://waybien.com/) - Enhanced Wayback Machine interface for browsing archived websites.
 - [Meawfy](https://meawfy.com/) - Web archiving and snapshot service.
 - [waybackpy](https://pypi.org/project/waybackpy/) - Python package that interfaces with the Internet Archive's Wayback Machine APIs. Archive pages and retrieve archived pages easily.
+- [Web Archive Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/web-archive-research-mcp) - MCP server for AI agents to research archived web page snapshots, powered by OpenAny, The B2A Gateway (https://openany.si).
 - [CachedPages](http://www.cachedpages.com/) - A cached page is a snapshot or a version of a web page saved at a specific time and stored by a web server as a backup copy.
 - [Google Cached Pages of Any Website](https://cachedview.com/) - The Google Cache Browser for any page on Internet.
 - [CurlShot](https://curlshot.com) - Capture a full-page screenshot or PDF of any URL as it looks now, rendered in a real Chromium browser; free web tool with no account, plus an API (100 free captures/month, paid plans).
