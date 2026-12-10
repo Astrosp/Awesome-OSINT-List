@@ -1551,6 +1551,7 @@ custom made google search engine for perticular fields
 - [Metagoofil](https://github.com/laramies/metagoofil) - Metadata harvester from public documents.
 - [Mat2](https://0xacab.org/jvoisin/mat2) - Metadata removal tool for privacy.
 - [MetaClean](https://github.com/Moresyl/metaclean) - Open-source desktop tool for inspecting and removing metadata locally from images, PDFs, Office documents, and text files.
+- [RemoveDog Metadata Inspector](https://github.com/0xDrummer/metadata-inspector) - Open-source browser and Node.js CLI inspector for EXIF, GPS, XMP, IPTC DigitalSourceType, PNG AI chunks, and C2PA container markers.
 - [PDF Parser](https://blog.didierstevens.com/programs/pdf-tools/) - Analyze and parse PDF files for metadata and structure.
 - [Binwalk](https://github.com/ReFirmLabs/binwalk) - Firmware analysis tool for embedded file extraction.
 - [TrID](https://mark0.net/soft-trid-e.html) - File identifier based on binary signatures.
