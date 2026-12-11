@@ -293,6 +293,7 @@ Data Leak, scam, username, domain, social
 ### AI Detection & Verification
 
 - [r/RealOrAI](https://www.reddit.com/r/RealOrAI/) - Reddit community for detecting AI-generated content.
+- [Real from AI](https://realfromai.com/) - Free, no sign-up check of whether an image, post screenshot, text or voice clip looks AI-made, with the clues and C2PA credentials.
 - [SlopTotal](https://sloptotal.com/) - Open-source AI text detector that runs 23 detection engines on pasted text, a URL or a document and shows each engine's score. Can also be self-hosted.
 
 ### AI Model Repository & Tools
