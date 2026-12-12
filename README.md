@@ -274,6 +274,7 @@ Data Leak, scam, username, domain, social
 
 - [OSINT LLM](https://huggingface.co/spaces/tomvaillant/osint-llm) - AI-powered OSINT assistant on Hugging Face.
 - [Threat Intelligence AI](https://threatlandscape.ai/) - Threat Landscape Copilot - Conversational access to continuously updated, structured threat intelligence.
+- [Vulnerability Exposure Analyzer](https://github.com/MRFrazer25/Vulnerability-Exposure-Analyzer) - Open-source Streamlit app where an AI agent checks IPs, domains, CVEs and software versions against NVD, CISA KEV, Shodan and more for confirmed vulnerabilities.
 - [ai-toolkit](https://huggingface.co/spaces/JournalistsonHF/ai-toolkit) - The Essential AI Toolkit for Journalists and Content Creators, All the tools listed here are free to use and open-source!
 
 ### AI Image & Video Generation
