@@ -820,7 +820,6 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [SynapsInt](https://synapsint.com/) - Free unified OSINT tool aggregating domain, IP, ASN, WHOIS, DNS records, ports, and phishing analysis.
 - [InfoTracer](https://infotracer.com/) - Instant Public Records Search Contact Info, Criminal Records, Arrests, Assets, Social Profiles & More.
 - [MetaDefender](https://metadefender.opswat.com/) - Find threats in File, url, ip addr, hash ....
-- [Username Search](https://usersearch.org/) - Find someone by username or email on Social Networks, Dating Sites, Forums, Crypto Forums, Chat Sites and Blogs. 600+ sites Supported! Largest Reverse User Search Online.
 - [SpyTox](https://www.spytox.com/) - Find people, personal info & phone numbers.
 - [Effect Group](https://effectgroup.io/) - Open Source Research Platform: Our open Source Research Platform allows journalists, lawyers, private investigators and more to find information on people that is openly available on the web.
 - [osrframework](https://pypi.org/project/osrframework/) - OSRFramework, the Open Sources Research Framework is a AGPLv3+ project by i3visio focused on providing API and tools to perform more accurate online researches.
@@ -887,7 +886,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Blackbird](https://github.com/p1ngul1n0/blackbird) - OSINT tool to search for accounts by username across social networks.
 - [Nexfil](https://github.com/thewhiteh4t/nexfil) - OSINT tool for finding profiles by username.
 - [Search4Faces](https://search4faces.com/) - Reverse face search in social networks.
-- [Usersearch.org](https://usersearch.org/) - Find someone by username across 600+ sites.
+- [UserSearch.com](https://usersearch.com/) - Username, email and phone research; some username searches are free, while full access needs an account and premium data is paid.
 - [Instant Username Search](https://instantusername.com/) - Check username availability across 100+ sites.
 - [Namecheckr](https://www.namecheckr.com/) - Check username and domain availability.
 
