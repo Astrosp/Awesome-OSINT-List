@@ -1770,6 +1770,7 @@ custom made google search engine for perticular fields
 - [TriNetLayer](https://trinetlayer.com/) - Network layer analysis and IP intelligence.
 - [IPLoop](https://iploop.io) - Residential proxy platform (2M+ IPs, 195+ countries). Route OSINT recon through real residential IPs. Python SDK with 66 site presets.
 - [PendingDelete.net](https://pendingdelete.net/) - Free daily lists of expiring and pending-delete domains with registry-confirmed drop times, plus WHOIS and RDAP lookups. No sign-up required.
+- [XYUtil Security & DNS Suite](https://www.xyutil.com/security-tools/en/) - Free no-signup EDNS0/TCP DNS, WHOIS/RDAP, passive CT subdomain, SSL/TLS, BGP ASN, and SPF/DKIM/DMARC email authentication probers.
 
 <br>
 
