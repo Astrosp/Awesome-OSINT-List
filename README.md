@@ -1696,6 +1696,7 @@ custom made google search engine for perticular fields
 [⇧ Top](#index)
 
 ## Domain / IP / DNS
+- [Domain Availability Checker (Apify Actor + free CLI)](https://apify.com/juanga/domain-availability-checker-bulk) - Bulk checks domain registration availability across many TLDs via RDAP, with a free open-source CLI alternative.
 
 
 ### URL's
