@@ -1203,6 +1203,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Find Telegram Channels/Bots/Groups](https://xtea.io/ts_en.html) - Search for telegram group, channels, bots.
 - [Telegram Group: Find Telegram Channels, Bots & Groups](https://www.telegram-group.com/en/) - Telegram Channels, Groups, and Bots.
 - [TelegramDB.org](https://telegramdb.org/) - TelegramDB is a service that allows you to search for channels, groups and their members.
+- [TeleTraff Free Telegram Tools](https://teletraff.com/en/telegram-tools) - Free web utilities for Telegram account health & spamblock lookup, ID registration-age estimation, proxy checking, and public channel discovery across 5M+ indexed channels.
 - [Global Telegram Database](https://t.me/s/privatelinks) - Telegram Database: channels, groups and users.
 
 <br>
