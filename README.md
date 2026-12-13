@@ -909,6 +909,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Email Dossier](https://centralops.net/co/emaildossier.aspx) - Check if email address is valid or not.
 - [Email Format](https://www.email-format.com/) - Find the email address formats in use at thousands of companies.
 - [Email Header Analyzer](https://mxtoolbox.com/EmailHeaders.aspx) - Email headers are present on every email you receive via the Internet and can provide valuable diagnostic information like hop delays, anti-spam results and more. If you need help getting copies of your email headers.
+- [BestIPHider Email Header Analyzer](https://bestiphider.com/email-header-analyzer/) - Parses pasted raw email headers in the browser, listing Received hops with delays and IPs and any SPF, DKIM and DMARC results.
 - [E-mail search tool](https://www.aware-online.com/osint-tools/e-mail-search-tool/) - Email search tool - Research on email addresses.
 - [Proofy](https://proofy.io/) - Email address verifier, or email checker, is a tool that can clean your email list from temporary or invalid emails.
 - [Email Permutator](http://metricsparrow.com/toolkit/email-permutator/) - Create unique email address of given info.
