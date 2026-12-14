@@ -1945,6 +1945,7 @@ custom made google search engine for perticular fields
 - [Apple Maps](https://www.apple.com/maps/) - Apple's mapping service with Look Around feature.
 - [HERE WeGo](https://wego.here.com/) - Maps and navigation with offline capabilities.
 - [OldMapsOnline](https://www.oldmapsonline.org/) - Historical maps from libraries around the world.
+- [Historic Aerial View](https://historicaerialview.com/) - Compare historic aerial photos and old satellite imagery by year, 1924-2026.
 - [Soar Earth](https://soar.earth/) - Geospatial data marketplace and mapping platform.
 
 <br>
