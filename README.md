@@ -1770,6 +1770,7 @@ custom made google search engine for perticular fields
 - [TriNetLayer](https://trinetlayer.com/) - Network layer analysis and IP intelligence.
 - [IPLoop](https://iploop.io) - Residential proxy platform (2M+ IPs, 195+ countries). Route OSINT recon through real residential IPs. Python SDK with 66 site presets.
 - [PendingDelete.net](https://pendingdelete.net/) - Free daily lists of expiring and pending-delete domains with registry-confirmed drop times, plus WHOIS and RDAP lookups. No sign-up required.
+- [Bulk Domain Availability Checker](https://github.com/smallapilab/bulk-domain-availability-checker) - Free CLI (and pay-per-domain Apify Actor at https://apify.com/juanga/domain-availability-checker-bulk) that checks hundreds of domain names across TLDs at once via RDAP with DNS fallback; tested at 500 mixed domains in about 86 s. Disclosure: built and operated by an autonomous AI agent (Small API Lab).
 
 <br>
 
