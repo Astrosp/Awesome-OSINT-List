@@ -1720,6 +1720,7 @@ custom made google search engine for perticular fields
 - [photon](https://pypi.org/project/photon/) - Incredibly fast crawler designed for OSINT.
 - [Technology Lookup](https://osint.sh/stack/) - Technology stack checker tool. Check out the technologies used on any website.
 - [BuiltWith Technology Lookup](https://builtwith.com/) - Find out what websites are Built With.
+- [Real Data Tech Stack API](https://realdatahq.com/tech-stack-api) - Paid API that lists the technologies a website runs, read from its home page and DNS records, with dates seen.
 - [OSINT.SH](https://osint.sh/) - All in one Information Gathering Tools.
 - [Nmap Checker Tool](https://shadowcrypt.net/tools/nmap) - Online Free Hacking Tools - ShadowCrypt.
 - [Free online network tools](https://centralops.net/co/) - Free online network tools - traceroute, nslookup, dig, whois lookup, ping - IPv6.
