@@ -553,6 +553,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Free Fax](https://faxzero.com/) - Send faxes for free to anywhere in the U.S. and Canada Or, Send an International Fax.
 - [Receive-sms-now.com](http://receive-sms-now.com/) - Free temporary phone numbers for SMS verification.
 - [Receive SMS Online](https://hs3x.com/) - Receive sms online.
+- [Receive SMS Live](https://receive-smss.live/) - Free temporary phone numbers in 51 countries for receiving SMS online without an account.
 - [Smstome.com](https://smstome.com/) - Virtual Temporary and Disposable Phone Numbers.
 - [Amazon SNS](https://aws.amazon.com/sns/) - Amazon Simple Notification Service (SNS) sends notifications two ways, A2A and A2P. A2A provides high-throughput, push-based, many-to-many messaging between distributed systems, microservices, and event-driven serverless applications. These applications include Amazon Simple Queue Service (SQS), Amazon Kinesis Data Firehose, AWS Lambda, and other HTTPS endpoints. A2P functionality lets you send messages to your customers with SMS texts, push notifications, and email.
 - [Twilio](https://www.twilio.com/) - Api for sms services.
