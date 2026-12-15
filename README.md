@@ -259,6 +259,7 @@ Data Leak, scam, username, domain, social
 - [Phind](https://www.phind.com/) - AI search engine optimized for developers and technical queries.
 - [Exa.ai](https://exa.ai) - Ai search engine.
 - [Keenable](https://keenable.ai) - Independent web search index for AI agents, with search and page fetch over API, CLI and MCP.
+- [TinyFish](https://www.tinyfish.ai/) - Web search, page fetch and a hosted browser agent for AI agents, over API and MCP.
 
 ### AI Research & Academic Tools
 
