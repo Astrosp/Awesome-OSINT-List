@@ -269,6 +269,7 @@ Data Leak, scam, username, domain, social
 - [Scite.ai](https://scite.ai/) - AI tool to see how publications cite each other.
 - [ChatPDF](https://www.chatpdf.com/) - Upload a PDF and ask it questions. It's simple, straightforward, and great to learn information from.
 - [YouLearn](https://www.youlearn.ai/) - Learn from an AI tutor that understands your pdfs, videos, and slides.
+- [Plainsight](https://github.com/odyssaias/Plainsight) - AI tool to grade a company, service, product, or place against your values or specifications.
 
 ### AI for OSINT & Threat Intelligence
 
