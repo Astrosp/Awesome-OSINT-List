@@ -2383,6 +2383,7 @@ custom made google search engine for perticular fields
 - [Solscan](https://solscan.io/) - Solana blockchain explorer.
 - [Polygonscan](https://polygonscan.com/) - Polygon blockchain explorer.
 - [BSCScan](https://bscscan.com/) - Binance Smart Chain explorer.
+- [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Read-only Solana token risk MCP server for AI agents: price, liquidity, mint authority, top-holder share and the RugCheck score.
 
 <br>
 
