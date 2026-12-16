@@ -2383,6 +2383,7 @@ custom made google search engine for perticular fields
 - [Solscan](https://solscan.io/) - Solana blockchain explorer.
 - [Polygonscan](https://polygonscan.com/) - Polygon blockchain explorer.
 - [BSCScan](https://bscscan.com/) - Binance Smart Chain explorer.
+- [DexTrading](https://dextrading.com/tracked-wallets) - Look up any Solana or EVM wallet's DEX buys and sells, follow it with alerts, and see who created a meme coin.
 
 <br>
 
