@@ -1743,6 +1743,7 @@ custom made google search engine for perticular fields
 - [Punkspider](https://punkspider.org/) - Searching for vulnerable websites is coming back soon! Are you new to web security and have no idea what the heck we're talking about.
 - [metabigor](https://github.com/j3ssie/metabigor) - OSINT tools and more but without API key.
 - [DomainIntel](https://domainintel.onrender.com) - Real-time domain intelligence API (RDAP, DNS-over-HTTPS, Certificate Transparencyy, bulk lookups). Free tier.
+- [Vaneform](https://vaneform.com/) - Website traffic estimator and domain intelligence tool with traffic sources, top countries, RDAP/WHOIS, and REST API.
 - [urldna](https://urldna.io) - Gather info about URL: ssl cert, ip, header, metadat ...
 - [Check-The-Sum](https://check-the-sum.fr/) - Database of IP addresses, domains and malicious files collected from a network of honeypots.
 - [SubDomainRadar.io](https://subdomainradar.io/) - All-in-one recon platform: 50+ data sources for subdomain discovery, port & vulnerability scans, screenshots, and API access.
