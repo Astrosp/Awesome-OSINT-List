@@ -1504,6 +1504,7 @@ custom made google search engine for perticular fields
 - [Pixabay](https://pixabay.com/images/search/) - Free Image gallery.
 - [picarta.ai](https://www.picarta.ai/) - Find where a photo has been taken using AI.
 - [Oceanir](https://oceanir.ai/) - Estimates photo locations from visible clues without GPS metadata. Freemium; results require independent verification.
+- [SiliconAperture](https://kluter.github.io/SiliconAperture/) - Measures an object's size, or its distance from the camera, from a single photo, processed locally in the browser.
 
 ### Music
 
@@ -1985,6 +1986,7 @@ custom made google search engine for perticular fields
 - [SunCalc](https://www.suncalc.org/) - Shows sun position and sunlight phases for geolocation verification.
 - [ShadowCalculator](https://app.shadowmap.org/) - Shadow analysis for time and location verification.
 - [TracePoint](https://kluter.github.io/TracePoint/) - Geolocate the origin point of a photograph using geometric ray intersection. Client-side, no uploads.
+- [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) - Browser port of Bellingcat's ShadowFinder: maps where an object's shadow in a photo could have been cast at a given date and time.
 
 <br>
 
