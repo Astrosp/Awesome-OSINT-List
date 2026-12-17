@@ -886,6 +886,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [snoop](https://github.com/snooppr/snoop) - Snoop Project One of the most promising OSINT tools to search for nicknames. Over 4000+ sites (THE BEST ONE).
 - [Blackbird](https://github.com/p1ngul1n0/blackbird) - OSINT tool to search for accounts by username across social networks.
 - [Nexfil](https://github.com/thewhiteh4t/nexfil) - OSINT tool for finding profiles by username.
+- [Parmak İzi](https://github.com/cybergah/parmakizi) - Open-source CLI and web tool that checks a username across 87 public platforms, with weekly-verified rules and Tor support.
 - [Search4Faces](https://search4faces.com/) - Reverse face search in social networks.
 - [UserSearch.com](https://usersearch.com/) - Username, email and phone research; some username searches are free, while full access needs an account and premium data is paid.
 - [Instant Username Search](https://instantusername.com/) - Check username availability across 100+ sites.
