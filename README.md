@@ -1771,6 +1771,7 @@ custom made google search engine for perticular fields
 - [TriNetLayer](https://trinetlayer.com/) - Network layer analysis and IP intelligence.
 - [IPLoop](https://iploop.io) - Residential proxy platform (2M+ IPs, 195+ countries). Route OSINT recon through real residential IPs. Python SDK with 66 site presets.
 - [PendingDelete.net](https://pendingdelete.net/) - Free daily lists of expiring and pending-delete domains with registry-confirmed drop times, plus WHOIS and RDAP lookups. No sign-up required.
+- [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) - Free, no-signup auditor checking domain robots.txt rules across 22 AI crawlers and /llms.txt availability, with a companion MIT CLI.
 
 <br>
 
