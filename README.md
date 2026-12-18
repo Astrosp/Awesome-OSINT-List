@@ -1689,6 +1689,7 @@ custom made google search engine for perticular fields
 - [Who.is](https://who.is/) - WHOIS Search, Domain Name, Website, and IP Tools.
 - [Whoxy](https://www.whoxy.com/) - Whoxy domain search engine.
 - [Whois History](https://osint.sh/whoishistory/) - Lets you see all the historical WHOIS records of a domain name.
+- [WhoisFreaks WHOIS History](https://whoisfreaks.com/tools/whois/history/lookup) - Historical WHOIS records back to 1986, including pre-GDPR registrant details; full records require signing in.
 - [Karma.Domains WHOIS Lookup](https://karma.domains/en/whois-lookup/) - Free WHOIS lookup (no signup, 10 domains/day) showing registration dates, status and contacts in readable tables; companion free DNS lookup at karma.domains/en/dns-lookup/.
 
 <br>
