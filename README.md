@@ -1223,6 +1223,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 ## TikTok
 
 - [TIKTOK Search Engine](https://cse.google.com/cse?cx=011444696387487602669:aqf7d9w73om) - Custom search for tiktok.
+- [DataForTok](https://datafortok.com/) - TikTok data API and MCP server for AI agents: public TikTok profiles and videos as JSON, no TikTok login, pay per result.
 - [Hashtags for Likes](https://hashtagsforlikes.co/) - Tool for finding the best hashtags for TikTok posts.
 - [HypeAuditor](https://hypeauditor.com/) - Tool for analyzing the authenticity of TikTok influencers.
 - [Influence Grid](https://www.influencegrid.com/) - Tool for finding TikTok influencers.
