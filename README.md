@@ -2514,6 +2514,7 @@ custom made google search engine for perticular fields
 - [w3af](https://github.com/andresriancho/w3af) - Web application attack and audit framework.
 - [Wapiti](https://wapiti-scanner.github.io/) - Web application vulnerability scanner.
 - [XSStrike](https://github.com/s0md3v/XSStrike) - Advanced XSS detection and exploitation suite.
+- [es-chromium](https://eyalsec.com/tools/es-chromium) - Online DOM XSS scanner that shows where URL data reaches HTML or script in a page.
 - [SQLMap](https://sqlmap.org/) - Automatic SQL injection and database takeover tool.
 - [Commix](https://github.com/commixproject/commix) - Automated OS command injection and exploitation tool.
 - [NoSQLMap](https://github.com/codingo/NoSQLMap) - Automated NoSQL database enumeration and exploitation.
