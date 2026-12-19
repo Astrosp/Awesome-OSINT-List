@@ -2360,6 +2360,7 @@ custom made google search engine for perticular fields
 - [CARFAX](https://www.carfax.com/) - Vehicle history reports (paid).
 - [Bumper](https://www.bumper.com/) - Vehicle history and owner information.
 - [VehicleHistory.com](https://www.vehiclehistory.com/) - Free VIN lookup service.
+- [DOT Verdict](https://dotverdict.com/) - US carrier, OSHA, and USCG compliance lookup across FMCSA USDOT/MC safety records and out-of-service histories.
 
 <br>
 
