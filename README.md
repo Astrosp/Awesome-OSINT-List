@@ -2152,6 +2152,7 @@ custom made google search engine for perticular fields
 - [ICIJ Offshore Leaks Database](https://offshoreleaks.icij.org/) - Find out who's behind more than 810,000 offshore companies, foundations and trusts from the Pandora Papers, Paradise Papers, Bahamas Leaks, Panama Papers and Offshore Leaks investigations.
 - [Crunchbase](https://www.crunchbase.com/) - Discover innovative companies and the people behind them.
 - [PitchBook](https://pitchbook.com/) - Private capital market data and research.
+- [FundedThisWeek](https://fundedthisweek.com/) - Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled fund noise removed, free JSON/CSV API, and MCP server.
 - [ZoomInfo](https://www.zoominfo.com/) - B2B contact and company information database.
 - [D&B Hoovers](https://www.dnb.com/products/marketing-sales/dnb-hoovers.html) - Business information and sales intelligence.
 - [Manta](https://www.manta.com/) - Small business directory and data.
