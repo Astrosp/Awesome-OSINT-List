@@ -2559,6 +2559,7 @@ custom made google search engine for perticular fields
 - [CVE Integrate](https://cve.integrate.com.mo/) - CVE vulnerability database and integration platform.
 - [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) - Search public GitHub proof-of-concept repositories by CVE identifier.
 - [GRIMZ](https://grimz.no-do.dev/) - Armitage-style attack console for Linux: nmap, a live host map and ranked exploit suggestions with CVE and Metasploit (paid, 7-day free trial).
+- [HackerMe](https://hackerme.ai/) - External website security scanner that reports findings and fixes in plain language; free tier available.
 
 ### Content Discovery & Fuzzing
 
