@@ -1951,6 +1951,7 @@ custom made google search engine for perticular fields
 - [OldMapsOnline](https://www.oldmapsonline.org/) - Historical maps from libraries around the world.
 - [Historic Aerial View](https://historicaerialview.com/) - Compare historic aerial photos and old satellite imagery by year, 1924-2026.
 - [Soar Earth](https://soar.earth/) - Geospatial data marketplace and mapping platform.
+- [CountyMapFinder](https://countymapfinder.com/) - Offline browser lookup for all 3,235 US counties, FIPS codes, coordinates, and multi-county ZIP splits.
 
 <br>
 
