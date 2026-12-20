@@ -2360,6 +2360,7 @@ custom made google search engine for perticular fields
 - [CARFAX](https://www.carfax.com/) - Vehicle history reports (paid).
 - [Bumper](https://www.bumper.com/) - Vehicle history and owner information.
 - [VehicleHistory.com](https://www.vehiclehistory.com/) - Free VIN lookup service.
+- [stats.vin](https://stats.vin/) - Free archive of Copart and IAA salvage auction vehicles by VIN, with photos, damage and bids.
 
 <br>
 
