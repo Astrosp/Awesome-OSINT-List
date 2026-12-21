@@ -269,6 +269,7 @@ Data Leak, scam, username, domain, social
 - [Scite.ai](https://scite.ai/) - AI tool to see how publications cite each other.
 - [ChatPDF](https://www.chatpdf.com/) - Upload a PDF and ask it questions. It's simple, straightforward, and great to learn information from.
 - [YouLearn](https://www.youlearn.ai/) - Learn from an AI tutor that understands your pdfs, videos, and slides.
+- [Panda Federation Tools](https://github.com/pandadad0214/panda-federation-tools) - Open-source MCP server connecting AI assistants to public-data tools for academic citation verification, federal grants, tenders, and domain security audits.
 
 ### AI for OSINT & Threat Intelligence
 
