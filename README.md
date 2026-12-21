@@ -2172,6 +2172,7 @@ custom made google search engine for perticular fields
 <br>
 
 [⇧ Top](#index)
+- [CompanyGraph EU](https://github.com/stephanet88/companygraph-eu) - Open-source MCP server and CLI for official European company registries, BODACC insolvency, EU27 VIES VAT and GLEIF LEI data with provenance hashes.
 
 ## Police / LE / Fed
 
