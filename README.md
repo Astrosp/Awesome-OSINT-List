@@ -1239,6 +1239,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [TikTok Transcript by LurkAPI](https://lurkapi.com/free-tools/tiktok-transcript) - Get every word said in a public TikTok video from its captions, with timestamps, as text or an .srt file. Free, 5 tries a day without signup; runs on the paid LurkAPI API.
 - [Tokvid](https://tokvid.com/) - Tool for downloading TikTok videos.
 - [TubeHi](https://www.tubehi.com/) - Tool for analyzing TikTok and YouTube content.
+- [Unduhku](https://unduhku.com/) - Browser-based TikTok downloader for saving watermark-free MP4 videos, muted videos, MP3/M4A audio, and photo slides without login.
 
 <br>
 
