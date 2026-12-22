@@ -294,6 +294,7 @@ Data Leak, scam, username, domain, social
 
 - [r/RealOrAI](https://www.reddit.com/r/RealOrAI/) - Reddit community for detecting AI-generated content.
 - [SlopTotal](https://sloptotal.com/) - Open-source AI text detector that runs 23 detection engines on pasted text, a URL or a document and shows each engine's score. Can also be self-hosted.
+- [SocialMedia GPTHalf](https://github.com/yuzhang-zhong/socialmedia-gpthalf) - Open-source CLI that checks a public social post's C2PA provenance, writing-template signals and likely reader reactions separately, without a single AI-percentage score.
 
 ### AI Model Repository & Tools
 
