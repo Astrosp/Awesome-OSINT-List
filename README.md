@@ -537,7 +537,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [SkyOSINT](https://skyosint.io) - OSINT platform for intelligence gathering and analysis.
 - [DeadDrop](https://deaddrop.theosintconsultants.com/dashboard) - OSINT dashboard and investigation tool from The OSINT Consultants.
 - [30Tools](https://30tools.com/) - Collection of 30+ useful online tools for various OSINT and productivity tasks.
-- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Open-source app that checks public or your own HTTP/SOCKS proxies against a target site and serves working ones through one rotating local proxy.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Finds free proxies, checks them on the site you need and lets you use them right away.
 
 <br>
 
