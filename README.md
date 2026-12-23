@@ -1642,6 +1642,7 @@ custom made google search engine for perticular fields
 
 ## Dataset
 
+- [Alertadata](https://alertadata.com/samples) - Direct-from-source public tenders, company registers, grants, building permits, and economic calendar datasets with free daily CSV and JSON samples.
 - [Datasetsearch.research.google.com](https://datasetsearch.research.google.com/) - Dataset Search is a search engine for datasets. Using a simple keyword search, users can discover datasets hosted in thousands of repositories across the Web.
 - [Data.gov](https://www.data.gov/) - Here you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more.
 - [data.world](https://data.world/) - The Data Catalog Platform.
