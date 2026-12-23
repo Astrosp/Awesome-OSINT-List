@@ -657,6 +657,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Security in a Box](https://securityinabox.org/en/) - Digital security tools and tactics.
 - [PRISM Break](https://prism-break.org/en/) - Opt out of global data survelliance programs like PRISM, XKeyscore and Tempora.
 - [F*ck Data Brokers](https://databrokers.dev/) - MIT-licensed local tool for preparing data-broker removal requests through your own mailbox; it does not search broker sites or prove deletion.
+- [Frame Data-Broker Opt-Out Directory](https://frameprivacy.com/tools/data-brokers) - Free searchable directory of data broker and people-search opt-out pages for Canada, the United States, and Europe, with a checklist kept in the browser.
 - [Security First - Umbrella](https://secfirst.org/umbrella/) - Umbrella is the only security handbook you'll ever need in a free, open source app. It's up-to-date information you can trust. And it's always in your pocket.
 - [Matweb.info](https://matweb.info/) - Remove Metadata The file you see is just the tip of the iceberg. Remove the hidden metadata with MAT2.
 - [Metacleaner.com](https://metacleaner.com/) - MetaCleaner helps you stay anonymous Clean your files MetaData online.
