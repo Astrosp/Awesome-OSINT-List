@@ -1719,7 +1719,7 @@ custom made google search engine for perticular fields
 - [Internet Census 2012](http://census2012.sourceforge.net/paper.html) - Overview of 180 Billion service probe records from May to December 2012.
 - [ONYPHE](https://www.onyphe.io/) - ONYPHE is an Attack Surface Management & Attack Surface Discovery solution built as a Cyber Defense Search Engine. We scan the entire Internet and Dark Web for exposed assets and crawl the links just like a Web search engine. Our data is searchable with a Web form or directly from our numerous APIs.
 - [IPLeak](https://ipleak.net/) - Check your browser for IP, DNS, WebRTC, and torrent address leaks.
-- [AnonymFlow WebRTC Leak Test](https://www.anonymflow.com/en/webrtc-leak-test) - Runs in the browser and lists the local and public IPs exposed through WebRTC ICE candidates, with a verdict and per-browser fixes.
+- [AnonymFlow WebRTC Leak Test](https://www.anonymflow.com/en/webrtc-leak-test) - Runs in the browser and lists the local and public IPs exposed through WebRTC ICE candidates, with a clear verdict and how to fix a leak.
 - [Robtex](https://www.robtex.com) - Robtex is used for various kinds of research of IP numbers, Domain names, etc.
 - [Wappalyzer](https://www.wappalyzer.com/lookup/) - Instantly reveal the technology stack of any website, such as CMS, ecommerce platform or payment processor, as well as company and contact details.
 - [photon](https://pypi.org/project/photon/) - Incredibly fast crawler designed for OSINT.
