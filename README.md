@@ -655,6 +655,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Consumer Reports Security Planner](https://securityplanner.consumerreports.org/) - Get personalized recommendations to cut down on data collection and secure sensitive personal info.
 - [Security in a Box](https://securityinabox.org/en/) - Digital security tools and tactics.
 - [PRISM Break](https://prism-break.org/en/) - Opt out of global data survelliance programs like PRISM, XKeyscore and Tempora.
+- [F*ck Data Brokers](https://databrokers.dev/) - MIT-licensed local tool for preparing data-broker removal requests through your own mailbox; it does not search broker sites or prove deletion.
 - [Security First - Umbrella](https://secfirst.org/umbrella/) - Umbrella is the only security handbook you'll ever need in a free, open source app. It's up-to-date information you can trust. And it's always in your pocket.
 - [Matweb.info](https://matweb.info/) - Remove Metadata The file you see is just the tip of the iceberg. Remove the hidden metadata with MAT2.
 - [Metacleaner.com](https://metacleaner.com/) - MetaCleaner helps you stay anonymous Clean your files MetaData online.
