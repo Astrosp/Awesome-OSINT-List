@@ -2391,6 +2391,7 @@ custom made google search engine for perticular fields
 - [Solscan](https://solscan.io/) - Solana blockchain explorer.
 - [Polygonscan](https://polygonscan.com/) - Polygon blockchain explorer.
 - [BSCScan](https://bscscan.com/) - Binance Smart Chain explorer.
+- [Deep Blue Alpha Hack Tracker](https://deepbluealpha.io/wallets/hacks) - Follows funds from wallets publicly linked to crypto hacks and exploits as they move on Ethereum.
 
 <br>
 
