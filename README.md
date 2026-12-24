@@ -1077,6 +1077,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [youtubetranscript](https://youtubetranscript.com/) - Extremely fast free online service for converting YouTube videos to text. Not perfect quality, but quite acceptable and very fast.
 - [Voqusa](https://www.voqusa.com/) - Free web tool and Chrome extension that converts a public TikTok, YouTube Shorts or Instagram Reels link into a text transcript with timestamps; useful for quoting and archiving short-video claims.
 - [Who Sponsors](https://whosponsors.org/) - Shows which brands paid a YouTube channel, with the video and the moment each ad starts.
+- [Suprsonic Channel Follow](https://suprsonic.ai/youtube-channel-monitoring) - Emails the full transcript of each new video of the YouTube channels you follow, or only when a word you chose is said.
 
 <br>
 
