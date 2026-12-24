@@ -1550,6 +1550,7 @@ custom made google search engine for perticular fields
 - [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, remove, edit and verify supported image metadata locally in the browser without uploading files or creating an account.
 - [Narqo](https://narqo.com/tools/photo-metadata) - View, edit or strip EXIF, GPS and camera data from photos in the browser; no upload and no account.
 - [WhatsInMyFile](https://whatsinmyfile.com/) - View and remove metadata, GPS and hidden text in photos, PDFs and Office files in the browser, with no upload.
+- [Priviy Photo Metadata Viewer](https://www.priviy.com/en/metadata-viewer) - Shows EXIF, camera, date and GPS coordinates of a photo in the browser, no upload, and exports a metadata-free copy.
 - [Get-Metadata](https://www.get-metadata.com/) - Extract metadata from documents, images, videos.
 - [FOCA](https://github.com/ElevenPaths/FOCA) - Metadata analysis tool for documents and files.
 - [Metagoofil](https://github.com/laramies/metagoofil) - Metadata harvester from public documents.
