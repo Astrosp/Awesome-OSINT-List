@@ -214,6 +214,7 @@ Experience an advanced career journey with us! 🚀
 - [Have I Been Ransomed?](https://haveibeenransom.com/) - Check if your email, phone or company has been leaked by ransomware gangs, stealers or traditional breaches.
 - [Breach House](https://breach.house/) - Free, open search of ransomware leaks, stealer logs, traditional breaches and leads by company, domain or email.
 - [OffSeq Breach](https://breach.offseq.com/) - Search a domain or email address across leaked datasets, forums, Telegram channels and marketplaces; free masked results without an account, paid monitoring, unmasking and API.
+- [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) - Free infostealer exposure check for an email, username, domain or IP, with no account needed and a free API.
 
 <br>
 
