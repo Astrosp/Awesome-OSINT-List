@@ -1555,6 +1555,7 @@ custom made google search engine for perticular fields
 - [Mat2](https://0xacab.org/jvoisin/mat2) - Metadata removal tool for privacy.
 - [MetaClean](https://github.com/Moresyl/metaclean) - Open-source desktop tool for inspecting and removing metadata locally from images, PDFs, Office documents, and text files.
 - [PDF Parser](https://blog.didierstevens.com/programs/pdf-tools/) - Analyze and parse PDF files for metadata and structure.
+- [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/redaction-checker.html) - Zero-upload MIT browser tool that inspects PDFs for flawed black-box redactions, hidden text, XMP metadata, and incremental-update leaks.
 - [Binwalk](https://github.com/ReFirmLabs/binwalk) - Firmware analysis tool for embedded file extraction.
 - [TrID](https://mark0.net/soft-trid-e.html) - File identifier based on binary signatures.
 - [File Signature Database](https://www.filesignatures.net/) - Database of file type signatures and headers.
