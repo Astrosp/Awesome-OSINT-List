@@ -1218,6 +1218,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [SnapScraper](https://rhematt.github.io/Snap-Scraper/) - SnapScraper is an open source intelligence tool which enables users to download media uploaded to Snapchat’s Snap Map using a set of latitude and longitude co-ordinates.
 - [snapmap-archiver](https://pypi.org/project/snapmap-archiver/) - Download all Snapmaps content from a specific location.
 - [Snapchat Story Viewer by LurkAPI](https://lurkapi.com/free-tools/snapchat-story-viewer) - Watch a public Snapchat profile's current story, highlights and Spotlight videos without an account, so you never show up in its viewers. Free, 5 tries a day without signup; runs on the paid LurkAPI API.
+- [SnapDataHub](https://snapdatahub.com/) - Tool for viewing public Snapchat profile stats: subscriber counts, Spotlight performance, engagement and growth data.
 
 <br>
 
@@ -1229,12 +1230,12 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Hashtags for Likes](https://hashtagsforlikes.co/) - Tool for finding the best hashtags for TikTok posts.
 - [HypeAuditor](https://hypeauditor.com/) - Tool for analyzing the authenticity of TikTok influencers.
 - [Influence Grid](https://www.influencegrid.com/) - Tool for finding TikTok influencers.
-- [InstaFollowers](https://www.instafollowers.co/) - Tool for finding TikTok user IDs.
 - [Mavekite.com](https://mavekite.com/) - Tool for managing and analyzing TikTok campaigns.
 - [OSINT Combine TikTok Quick Search](https://osintcombine.com/) - Quick search tool for TikTok profiles.
 - [Savefrom.net](https://savefrom.net/) - Tool for downloading TikTok videos.
 - [Snaptik.app](https://snaptik.app/) - Tool for downloading TikTok videos.
 - [Socid_extractor](https://github.com/soxoj/socid-extractor) - Tool for extracting social media IDs.
+- [TKMetrics](https://tkmetrics.com/) - Tool for viewing public TikTok creator stats, hashtag trends and earnings estimates.
 - [Tikbuddy](https://tikbuddy.com/) - Tool for analyzing TikTok profiles and content.
 - [TikTok API](https://developers.tiktok.com/) - API for interacting with TikTok.
 - [TikTok Creative Center Statistics](https://www.tiktok.com/business/creativecenter) - Tool for finding trending hashtags and content on TikTok.
