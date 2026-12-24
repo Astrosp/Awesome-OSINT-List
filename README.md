@@ -2382,6 +2382,7 @@ custom made google search engine for perticular fields
 - [BTC Parser](https://btcparser.com/) - Bitcoin transaction analysis tool.
 - [Breadcrumbs](https://www.breadcrumbs.app/) - Blockchain investigation platform.
 - [Fenrir](https://www.usefenrir.com/) - Free browser-based crypto transaction tracer for Ethereum, L2s, Bitcoin, Solana and TRON.
+- [Recupero Ariane](https://recupero.io/terminal.html) - Free multi-chain crypto forensics API and MCP for OFAC/EU/UKSL sanctions screening, phishing OSINT, bridge decoding, and STIX 2.1 export.
 - [Nansen](https://www.nansen.ai/) - Blockchain analytics with wallet labels.
 - [Arkham Intelligence](https://www.arkhamintelligence.com/) - Crypto intelligence and entity tracking.
 - [Chainabuse](https://www.chainabuse.com/) - Report and search crypto scam addresses.
