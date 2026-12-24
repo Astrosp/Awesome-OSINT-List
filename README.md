@@ -1755,6 +1755,7 @@ custom made google search engine for perticular fields
 - [PulseDive](https://pulsedive.com/) - Free threat intelligence platform with IOCs and risk scoring.
 - [WhoisXMLAPI](https://www.whoisxmlapi.com/) - Domain and IP intelligence APIs.
 - [IPinfo](https://ipinfo.io/) - IP address data and geolocation API.
+- [CleanIP.cc](https://cleanip.cc/) - Free, read-only network path checker for developers running local CLIs: compares browser and terminal egress, IP type, ASN, WebRTC exposure, and timezone alignment.
 - [IP2Location.io](https://www.ip2location.io/) - IP geolocation API with country, city, coordinates, ASN and ISP data, plus proxy and VPN detection on eligible plans. Free plan available.
 - [IPQualityScore](https://www.ipqualityscore.com/) - Fraud detection and IP reputation.
 - [IPASIS](https://ipasis.com) - Real-time bot detection and fraud prevention API combining IP reputation, proxy/VPN/Tor detection, and email validation in a single call.
