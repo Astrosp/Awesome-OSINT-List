@@ -2284,6 +2284,7 @@ custom made google search engine for perticular fields
 - [Katrina Spending Search](https://b2.caspio.com/dp/a4321000cb4905373d1946e5b33f) - Federal spending and public contract database for Hurricane Katrina recovery.
 - [AR College University 2017 Salaries](https://b2.caspio.com/dp.asp?AppKey=883210005c5e51279b424364aab2) - Public payroll records for Arkansas higher education faculty and staff.
 - [The Weapons ID Database](http://www.smallarmssurvey.org/weapons-and-markets/tools/weapons-id-database.html) - Small Arms Survey reference tool for identifying illicit weapons and ammunition.
+- [Tenderline.uk](https://tenderline.uk/) - UK public procurement intelligence across Find a Tender and Contracts Finder notices, buyer and winning supplier profiles, lot-level competition, and a hosted read-only MCP server ([AI assistant guide](https://tenderline.uk/ai-assistant)).
 
 <br>
 
