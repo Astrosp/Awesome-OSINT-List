@@ -214,6 +214,7 @@ Experience an advanced career journey with us! 🚀
 - [Have I Been Ransomed?](https://haveibeenransom.com/) - Check if your email, phone or company has been leaked by ransomware gangs, stealers or traditional breaches.
 - [Breach House](https://breach.house/) - Free, open search of ransomware leaks, stealer logs, traditional breaches and leads by company, domain or email.
 - [OffSeq Breach](https://breach.offseq.com/) - Search a domain or email address across leaked datasets, forums, Telegram channels and marketplaces; free masked results without an account, paid monitoring, unmasking and API.
+- [Darkwiser](https://darkwiser.com/) - Commercial dark web monitoring platform for leaked credentials, infostealer logs and stolen session tokens.
 
 <br>
 
