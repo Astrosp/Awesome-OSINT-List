@@ -2295,6 +2295,7 @@ custom made google search engine for perticular fields
 - [The Pegasus Project | OCCRP](https://cdn.occrp.org/projects/project-p/#/) - Investigative database tracking Pegasus spyware deployment and surveillance targets.
 - [COP26 registered attendees](https://datawrapper.dwcdn.net/UCUWs/3/) - Official delegate and attendee roster for the UN Climate Change Conference COP26.
 - [MuckRock](https://www.muckrock.com/) - Collaborative Freedom of Information Act (FOIA) filing service and public document repository.
+- [The Octopus Files](https://mcp.theoctopusfiles.com/preview) - Free keyword search over declassified government records (FBI Hoffa file, Black Dahlia, Pentagon UAP releases) with source PDF and page for every hit.
 - [GovSalaries](https://govsalaries.com/) - Searchable database of millions of US federal, state, and local public employee salaries.
 - [Openpayrolls.com](https://openpayrolls.com/) - Public employee compensation records and pension disclosures across the US.
 - [SeeThroughNY :: Pensions](https://www.seethroughny.net/pensions) - Search New York State and local government retirement pension payouts.
