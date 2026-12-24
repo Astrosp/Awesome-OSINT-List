@@ -1055,6 +1055,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Xquik](https://xquik.com/) - X (Twitter) data extraction platform for tweet search, user lookup, follower/following lists, engagement metrics, account monitoring, and trending topics. REST API with 40+ endpoints.
 - [Nitter Instances](https://github.com/zedeus/nitter/wiki/Instances) - List of alternative Twitter front-end instances for privacy.
 - [FollowerWonk](https://followerwonk.com/) - Twitter analytics tool to search bios and analyze followers.
+- [Deleted Tweets Finder](https://deletedtweetsfinder.com/) - Query merged Wayback Machine CDX snapshots across twitter.com, x.com, and mobile.twitter.com, check live vs. deleted post status without an X login, and decode 64-bit Snowflake UTC timestamps (includes a free daily single-URL lookup, public @GoogleEarth benchmark, and MIT CLI utility).
 
 <br>
 
