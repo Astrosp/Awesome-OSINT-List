@@ -2386,6 +2386,7 @@ custom made google search engine for perticular fields
 - [Arkham Intelligence](https://www.arkhamintelligence.com/) - Crypto intelligence and entity tracking.
 - [Chainabuse](https://www.chainabuse.com/) - Report and search crypto scam addresses.
 - [ScamAlert](https://scam-alert.io/) - Database of crypto scam addresses.
+- [LASIIMOV Rug Check](https://lasiimov.com/check) - Free memecoin lookup showing age, pool liquidity, top-holder concentration, mint and sell checks, and pool lock status.
 - [BitRef](https://bitref.com/) - Simple Bitcoin balance checker.
 - [Ethplorer](https://ethplorer.io/) - Ethereum token and wallet explorer.
 - [Solscan](https://solscan.io/) - Solana blockchain explorer.
