@@ -1164,6 +1164,8 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Twitch Tools](https://twitch-tools.rootonline.de/followerlist_viewer.php) - View the followers on any Twitch account.
 - [All Twitch Streamers Search](https://twitchstats.net/allstreamers) - All Twitch Streamers You can search any twitch streamers/channels here...
 - [Twitchmetrics.net](https://www.twitchmetrics.net/) - This website gives a meaningful insights about Twitch activity to subs and plebs alike.
+- [NoSub](https://nosubapp.com/) - Free no-signup browser player for watching available Twitch and Kick VODs and clips (including available subscriber-only VODs) with synced replay chat, plus a VOD availability checker and HLS M3U8 inspector.
+
 
 <br>
 
