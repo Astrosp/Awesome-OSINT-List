@@ -1989,6 +1989,7 @@ custom made google search engine for perticular fields
 - [SunCalc](https://www.suncalc.org/) - Shows sun position and sunlight phases for geolocation verification.
 - [ShadowCalculator](https://app.shadowmap.org/) - Shadow analysis for time and location verification.
 - [TracePoint](https://kluter.github.io/TracePoint/) - Geolocate the origin point of a photograph using geometric ray intersection. Client-side, no uploads.
+- [Makani converter](https://taza-ae.github.io/makani/) - Convert Dubai Makani building-entrance numbers to coordinates and back in the browser. Made by Taza.
 
 <br>
 
