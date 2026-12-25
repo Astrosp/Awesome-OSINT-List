@@ -1716,6 +1716,7 @@ custom made google search engine for perticular fields
 - [FOFA](https://fofa.so/) - Cyberspace search engine for mapping internet-connected assets and vulnerabilities.
 - [zoomeye](https://www.zoomeye.org/) - ZoomEye is a freemium online tool aimed to help aid cybersecurity in the areas of reconnaissance and threat evaluation.
 - [Censys](https://censys.io/domain) - Is a web-based search platform for assessing attack surface for Internet connected devices. The tool can be used not only to identify Internet connected assets and Internet of Things/Industrial Internet of Things (IoT/IIoT), but Internet-connected industrial control systems and platforms.
+- [NyxGuard](https://platform.nyxsynth.com/nyxguard) - Free live TLS and post-quantum readiness scanner inspecting domain X.509 certificates and cipher suites with CycloneDX 1.6 CBOM JSON export.
 - [ViewDNS.info](https://viewdns.info/) - Reverse IP Lookup Find all sites hosted on a given server. Domain / IP. Reverse Whois Lookup Find domain names owned by an individual or company.
 - [Internet Census 2012](http://census2012.sourceforge.net/paper.html) - Overview of 180 Billion service probe records from May to December 2012.
 - [ONYPHE](https://www.onyphe.io/) - ONYPHE is an Attack Surface Management & Attack Surface Discovery solution built as a Cyber Defense Search Engine. We scan the entire Internet and Dark Web for exposed assets and crawl the links just like a Web search engine. Our data is searchable with a Web form or directly from our numerous APIs.
