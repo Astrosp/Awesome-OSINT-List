@@ -456,7 +456,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [SQL Editor](https://www.mycompiler.io/new/sql) - Sql editor.
 - [SQLite Viewer](https://inloop.github.io/sqlite-viewer/) - Drop sqlite file and view content, sqlite viewer.
 - [SQLable](https://sqlable.com/) - A collection of SQL tools.
-- [OCR Text Extractor](https://osint.sh/ocr/) - OCR text extractor from png, jpeg, webp and pdf.(https://ocr.neulume.ai/en/developers/) - Extracts hardcoded subtitles with timestamps from videos and runs batch OCR on up to 1,000 screenshots or images.
+- [OCR Text Extractor](https://osint.sh/ocr/) - OCR text extractor from png, jpeg, webp and pdf.- [NeuLume OCR](https://ocr.neulume.ai/en/developers/) - Extracts hardcoded subtitles with timestamps from videos and runs batch OCR on up to 1,000 screenshots or images.
 - [Wetranscriber](https://www.wetranscriber.com/) - A free, simple and efficient transcription platform for individuals or teams.
 - [Tophonetics.com](https://tophonetics.com/) - This online converter of English text to IPA phonetic transcription will translate your English text into its phonetic transcription using the International Phonetic Alphabet.
 - [IPA Translator](https://ipatranslator.com/) - English to IPA translator with connected-speech analysis, showing weak forms, linking, and stress patterns — useful for verifying pronunciation in OSINT audio/video investigations. Supports US and UK English.
