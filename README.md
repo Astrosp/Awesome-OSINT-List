@@ -988,6 +988,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Canada411](https://www.canada411.ca/) - Canadian phone and address directory.
 - [sherlockeye](https://www.sherlockeye.io) - Search for any phone across 100+ sources in seconds.
 - [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Phone — Instantly.
+- [BulkPhoneValidator](https://bulkphonevalidator.com/) - Free browser phone validator checking carrier OCN, cell vs. landline type, and VoIP/TextNow risk across 245+ countries.
 
 <br>
 
