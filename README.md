@@ -1704,6 +1704,7 @@ custom made google search engine for perticular fields
 
 ### URL's
 
+- [IsIPOK](https://github.com/RogueAI2077/isipok) - Zero-dependency Node.js CLI and web tool for multi-source IP forensics, BGP upstream inspection, Geofeed checks, and 15-source DNSBL lookups.
 - [Focsec](https://focsec.com) - IP Threat Intelligence, provides general IP information, Proxy, TOR and VPN Detection.
 - [favihash](https://www.favihash.com/) - Get the hash of a favicon to identify websites using the same. Works on both open web and dark web.
 - [FaviconDL](https://favicondl.com/) - List every favicon a website declares, with link tags, sizes and direct file URLs, and download them.
