@@ -1207,6 +1207,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Telegram Group: Find Telegram Channels, Bots & Groups](https://www.telegram-group.com/en/) - Telegram Channels, Groups, and Bots.
 - [TelegramDB.org](https://telegramdb.org/) - TelegramDB is a service that allows you to search for channels, groups and their members.
 - [Global Telegram Database](https://t.me/s/privatelinks) - Telegram Database: channels, groups and users.
+- [QuSou](https://qusou.app/) - Free, no-login search engine across 625K+ clean public Telegram channels and 72M+ recent indexed posts with SimHash deduplication, 13 UI languages, CC BY 4.0 datasets (DOI: 10.5281/zenodo.25651018), and a 20-tool Remote MCP endpoint.
 
 <br>
 
