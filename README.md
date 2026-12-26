@@ -1989,6 +1989,7 @@ custom made google search engine for perticular fields
 - [SunCalc](https://www.suncalc.org/) - Shows sun position and sunlight phases for geolocation verification.
 - [ShadowCalculator](https://app.shadowmap.org/) - Shadow analysis for time and location verification.
 - [TracePoint](https://kluter.github.io/TracePoint/) - Geolocate the origin point of a photograph using geometric ray intersection. Client-side, no uploads.
+- [placeprobe](https://github.com/Skelf-Research/placeprobe) - Open source tool you run yourself that asks a vision model where a photo was likely taken, with reasoning and confidence.
 
 <br>
 
