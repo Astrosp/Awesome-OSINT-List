@@ -1759,6 +1759,7 @@ custom made google search engine for perticular fields
 - [IPQualityScore](https://www.ipqualityscore.com/) - Fraud detection and IP reputation.
 - [IPASIS](https://ipasis.com) - Real-time bot detection and fraud prevention API combining IP reputation, proxy/VPN/Tor detection, and email validation in a single call.
 - [Trustgate](https://trustgate.live/) - Fraud scoring for IPs, emails and phone numbers, with proxy, VPN and Tor detection, a 0-100 risk score and free no-signup checkers.
+- [Upwatchly DNS Lookup](https://upwatchly.com/tools/dns-lookup/) - Look up address records, mail servers and nameservers for a domain.
 - [IPok](https://ipok.io/) - Free, no-login IP reputation and "purity" checker that aggregates up to 8 risk/reputation sources and shows each source's verdict separately, classifies residential vs datacenter, profiles /24 C-block neighbors, and detects your real exit IP. Open-source CLI and Chrome extension available.
 - [IPScanner](https://ipscanner.io/) - IP lookup with the network class (residential, mobile, hosting, VPN, residential proxy or Tor) and a confidence score, plus an AI crawler directory and a Googlebot verifier.
 - [Frostbyte GeoIP API](https://api-catalog-three.vercel.app/services/ip-geolocation-api) - Free IP geolocation API returning country, city, ISP, coordinates, and timezone. 200 free lookups, no signup required.
