@@ -76,6 +76,7 @@ Experience an advanced career journey with us! 🚀
 - [Source Codes & Secrets](#source-codes)
 - [Google CSE](#google-cse)
 - [Dorking](#dork)
+- [VisualNotes OSINT Google Dork Builder](https://www.visualnotes.tech/tools) - Browser-based Google dork query builder for security research and reconnaissance.
 - [Resolvers](#resolvers)
 
 #### 4. People & Identity Resolution
