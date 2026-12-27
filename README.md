@@ -320,6 +320,7 @@ Data Leak, scam, username, domain, social
 - [LLM Guard](https://llm-guard.com/) - Security toolkit for LLM interactions with input/output filtering.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Toolkit for adding programmable guardrails to LLM applications.
 - [LangChain Security](https://python.langchain.com/docs/security) - Security best practices for LangChain applications.
+- [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) - Zero-dependency Node.js benchmark reproducing AI agent prompt-injection hijacks, retry loops, and context overflows with OpenTelemetry traces.
 
 #### AI Red Teaming & Adversarial Testing
 
