@@ -1761,6 +1761,7 @@ custom made google search engine for perticular fields
 - [Trustgate](https://trustgate.live/) - Fraud scoring for IPs, emails and phone numbers, with proxy, VPN and Tor detection, a 0-100 risk score and free no-signup checkers.
 - [IPok](https://ipok.io/) - Free, no-login IP reputation and "purity" checker that aggregates up to 8 risk/reputation sources and shows each source's verdict separately, classifies residential vs datacenter, profiles /24 C-block neighbors, and detects your real exit IP. Open-source CLI and Chrome extension available.
 - [IPScanner](https://ipscanner.io/) - IP lookup with the network class (residential, mobile, hosting, VPN, residential proxy or Tor) and a confidence score, plus an AI crawler directory and a Googlebot verifier.
+- [VPSding IP Lab](https://vpsding.com/en/ip/) - Free no-login 32-source IP reputation checker fusing threat feeds, live DNSBLs, BGP topology, RDAP, /24 neighbor pollution, CLI, and MCP.
 - [Frostbyte GeoIP API](https://api-catalog-three.vercel.app/services/ip-geolocation-api) - Free IP geolocation API returning country, city, ISP, coordinates, and timezone. 200 free lookups, no signup required.
 - [Frostbyte DNS API](https://api-catalog-three.vercel.app) - DNS record lookup API supporting A, AAAA, MX, NS, TXT, and CNAME queries with WHOIS data.
 - [Netlas.io](https://netlas.io/) - Internet intelligence search for domains, IPs, and certificates.
