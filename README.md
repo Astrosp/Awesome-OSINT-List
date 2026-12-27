@@ -295,6 +295,7 @@ Data Leak, scam, username, domain, social
 - [r/RealOrAI](https://www.reddit.com/r/RealOrAI/) - Reddit community for detecting AI-generated content.
 - [SlopTotal](https://sloptotal.com/) - Open-source AI text detector that runs 23 detection engines on pasted text, a URL or a document and shows each engine's score. Can also be self-hosted.
 - [IsThisPhoto.ai](https://isthisphoto.ai/) - Browser-based AI photo detector and image forensics workspace for inspecting EXIF metadata, C2PA Content Credentials, and compression heatmaps locally.
+- [DeepFakeCheck](https://deepfakecheck.io/) - Free, no-signup deepfake and AI media detector for images, video, audio, and text (2 free checks/day; uploads automatically deleted within 7 days).
 
 ### AI Model Repository & Tools
 
