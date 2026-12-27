@@ -944,6 +944,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [sherlockeye](https://www.sherlockeye.io) - Search for any email across 400+ sources in seconds.
 - [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Email — Instantly.
 - [Findemail.io](https://findemail.io/) - Find verified business and corporate email addresses for any company.
+- [OutboundArmor](https://maffiay.github.io/outbound-armor-b2b-domain-kyb-mcp/) - Browser DNS-over-HTTPS checker for MX, SPF, DMARC, Mimecast/Proofpoint security gateways, RDAP age, and 95+ DNS SaaS signals.
 
 <br>
 
