@@ -2548,6 +2548,7 @@ custom made google search engine for perticular fields
 - [MassDNS](https://github.com/blechschmidt/massdns) - High-performance DNS stub resolver.
 - [Fierce](https://github.com/mschwager/fierce) - DNS reconnaissance tool for locating non-contiguous IP space.
 - [Chaos](https://chaos.projectdiscovery.io/) - Project Discovery's internet-wide asset dataset.
+- [Lonkero](https://login.bountyy.fi/) - Paid SaaS for subdomain mapping, version fingerprinting and vulnerability scanning.
 
 ### Vulnerability Scanning
 
