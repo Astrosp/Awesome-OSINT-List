@@ -1276,6 +1276,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [WATools](https://watools.io/) - Collection of WhatsApp tools and utilities.
 - [WhatsApp Reverse Phone Lookup](https://www.reversephonecheck.com/) - Find WhatsApp users by phone number.
 - [WhatsApp Link Generator](https://create.wa.link/) - Create WhatsApp chat links without saving contacts.
+- [whatsapp-export-verify](https://github.com/Cleoooyan/whatsapp-export-verify) - Zero-dependency offline CLI to verify SHA-256 checksums and inspect WhatsApp .txt and .zip chat exports.
 
 ### Signal
 
