@@ -19,31 +19,6 @@ A curated list of OSINT tools and resources for penetration testing, reverse sea
 
 ---
 
-### Website and Autofill Extension
-<div align="center">
-  <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-astrosp">
-    <img src="/assets/Images/zapply_apply.png" alt="Apply to jobs in seconds with Zapply." width="800">
-  </a>
-</div>
-
-Explore Zapply’s website and check out:
-
-- Our Chrome extension, which autofills job applications in seconds.
-- A dedicated job board featuring the latest openings across various roles.
-- User accounts with multiple profiles for different resume types and roles.
-- Job application tracking with streaks and commitment awards.
-
-Experience an advanced career journey with us! 🚀
-
-<div align="center">
-  <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-astrosp">
-    <img src="/assets/Images/zapply_get_started.png" alt="Visit Zapply" width="600">
-  </a>
-  <br>
-  <sub>Sponsored by Zapply</sub>
-</div>
-
----
 
 ## Index
 
