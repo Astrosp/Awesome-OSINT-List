@@ -1504,7 +1504,7 @@ custom made google search engine for perticular fields
 - [TubeArchivist](https://www.tubearchivist.com/) - Self-hosted YouTube media server and archiver.
 - [YouTube Comment Finder](https://ytcomment.kmcat.uk/) - Search YouTube comments by keyword.
 - [YouTube Geo Search Tool](https://youtube.github.io/geo-search-tool/search.html) - Find geotagged YouTube videos.
-- [Frame by Frame Video Analysis](https://www.watchframebyframe.com/) - Watch videos frame by frame for verification.
+- [Musepool Video to Frames](https://musepool.art/en/video-to-frames) - Extract full-size stills from a saved video by scene, interval or single frame, locally in the browser.
 - [YouTube Thumbnail Grabber](https://www.youtube-thumbnail.com/) - Extract YouTube video thumbnails.
 - [Vimeo](https://vimeo.com/) - Video hosting and discovery platform.
 - [Dailymotion](https://www.dailymotion.com/) - Video sharing platform.
