@@ -2230,6 +2230,7 @@ custom made google search engine for perticular fields
 - [Texas Public Records Search](https://publicrecords.searchsystems.net/United_States_Free_Public_Records_by_State/Texas_Public_Records/) - Directory of Texas state and county public records, property, and court files.
 - [Arrest Bookings Search and Report](https://b2.caspio.com/dp/a1a3100009b7083c53a9405f8c6b) - Searchable database of recent arrest bookings and inmate logs.
 - [Credibly Accused](https://projects.propublica.org/credibly-accused/) - ProPublica investigative database of Catholic clergy credibly accused of sexual abuse.
+- [Neuramance Verify](https://verify.neuramance.com/) - Keyless screening against OFAC SDN, BIS CSL, HHS OIG LEIE, SEC EDGAR, and Federal Register with SHA-256 receipts and MCP.
 - [NJParcels.com](http://njparcels.com/property/) - New Jersey property records, tax assessments, and parcel map search.
 - [Social Security Death Master File](https://ssdmf.info/) - Searchable index of historical US Social Security death records.
 - [SortedByName.com](https://sortedbyname.com/) - Free public records and genealogy search organized alphabetically by name.
