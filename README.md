@@ -250,6 +250,7 @@ Data Leak, scam, username, domain, social
 - [OSINT LLM](https://huggingface.co/spaces/tomvaillant/osint-llm) - AI-powered OSINT assistant on Hugging Face.
 - [Threat Intelligence AI](https://threatlandscape.ai/) - Threat Landscape Copilot - Conversational access to continuously updated, structured threat intelligence.
 - [ai-toolkit](https://huggingface.co/spaces/JournalistsonHF/ai-toolkit) - The Essential AI Toolkit for Journalists and Content Creators, All the tools listed here are free to use and open-source!
+- [Commit Guardian](https://github.com/madiyarmoldakhmet-ai/cybersecyritybot) - Open-source AI AppSec & passive Defensive OSINT detective (TLS, DNS/SPF/DMARC/CAA, HTTP headers, crt.sh CT subdomains, RDAP, 14 code scanners + Proof-Carrying Self-Heal; live web & MCP).
 
 ### AI Image & Video Generation
 
