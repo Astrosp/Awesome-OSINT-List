@@ -2107,6 +2107,7 @@ custom made google search engine for perticular fields
 - [CoVi Analytics](https://www.covianalytics.com/) - At CoVi Analytics, we create easy-to-use tools (Apps) specifically for the operations team to help streamline operations, enhance efficiency, and empower growth through tech-driven solutions that simplify business activities, automate operations and deliver greater insights.
 - [Search Our PPP Loan Database](https://ppp.directory/search) - PPP loan database search.
 - [Search for Investment Fund Documents](https://www.sedar.com/search/search_form_mf_en.htm) - File, disclose and search for issuer information in Canada’s capital markets.
+- [SecBot](https://secbot.trade/agents) - Looks up SEC filings, insider trades, 13F fund holdings, congressional trades and FDA dates for US companies, with a limited free account.
 
 <br>
 
