@@ -2148,6 +2148,7 @@ custom made google search engine for perticular fields
 - [ValidFleetList (unknown Sail Boat database)](https://c0eru285.caspio.com/dp/0dc330002829dcc1ad864b5bb094) - ValidFleetList (unknown Sail Boat database) OSINT tool and resource.
 - [Viking Rifle Series Shooter Live Results](https://vikingrifleseries.caspio.com/dp/c8ac5000f29041f935cf42b6a641) - Viking Rifle Series Shooter Live Results OSINT tool and resource.
 - [Dato Capital](https://en.datocapital.com/) - Company and director search across the official registers of 38 jurisdictions, offshore centres included.
+- [Business Verification](https://fuelmyagent.com/plugins/business-verification) - Open-source AI agent plugin that checks contractor licenses, company registries and UK sanctions records; each lookup is billed through Apify.
 <br>
 
 [⇧ Top](#index)
