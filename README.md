@@ -2148,6 +2148,7 @@ custom made google search engine for perticular fields
 - [ValidFleetList (unknown Sail Boat database)](https://c0eru285.caspio.com/dp/0dc330002829dcc1ad864b5bb094) - ValidFleetList (unknown Sail Boat database) OSINT tool and resource.
 - [Viking Rifle Series Shooter Live Results](https://vikingrifleseries.caspio.com/dp/c8ac5000f29041f935cf42b6a641) - Viking Rifle Series Shooter Live Results OSINT tool and resource.
 - [Dato Capital](https://en.datocapital.com/) - Company and director search across the official registers of 38 jurisdictions, offshore centres included.
+- [Sumora Free API](https://github.com/Sumora/people-api) - Open-source API and MCP server that finds who runs a company from its website, company facts and recent events, each with its source page.
 <br>
 
 [⇧ Top](#index)
