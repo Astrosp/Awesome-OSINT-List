@@ -2053,6 +2053,7 @@ custom made google search engine for perticular fields
 - [RAND](http://rand.org) - RAND is a research organization that develops solutions to public policy challenges to help make communities throughout the world safer and more secure, healthier and more prosperous.
 - [Global Terrorism Database](https://www.start.umd.edu/gtd/) - The Global Terrorism Database™ (GTD) is an open-source database.
 - [Sanctions List Search](https://sanctionssearch.ofac.treas.gov/) - Sanctions List Search.
+- [Diplomatica Factbook](https://diplomatica.io/) - Sourced and dated country profiles that continue the discontinued CIA World Factbook, with sanctions and travel advisory pages.
 - [Trump Twitter Archive](https://www.thetrumparchive.com/) - Trump twitter archive.
 - [OFAC Sanctioned Search Engine](https://cse.google.com/cse?cx=e96467889fb82b9b0) - Custom google search for OFAC Sanction search.
 - [INFORMNAPALM](https://informnapalm.org/db/russian-aggression/#lang=en&page=m_unit) - InformNapalm volunteer intelligence community presents its interactive database, mapping Russian aggression against Ukraine as well as Georgia and Syria. More than 2000 OSINT investigations performed by InformNapalm.
