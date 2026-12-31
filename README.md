@@ -1601,6 +1601,7 @@ custom made google search engine for perticular fields
 - [Opendirsearch.abifog.com](https://opendirsearch.abifog.com/) - Find open directories with this tool. It uses google's engine for the actual search.
 - [Archive-it.org](https://archive-it.org/) - A digital library of Internet sites and other cultural artifacts in digital form. Like a paper library, we provide free access to researchers, historians, scholars, people with print disabilities, and the general public.
 - [Odcrawler.xyz](https://odcrawler.xyz/) - A search engine for open directories. Find millions of publicly available files!
+- [DirHaven](https://dirhaven.com/) - Search engine for open directories that finds public folders by filename or topic; searching needs no account.
 - [Google Docs CSE](https://cse.google.com/cse/publicurl?cx=013991603413798772546:rse-4irjrn8#gsc.tab=0) - Custom google search engine for documents search.
 - [Documents Search Engine](https://cse.google.com/cse?cx=e6756edc507bcfa91) - Custom google search.
 - [Cybersec Documents Search Engine](https://cse.google.com/cse?cx=013991603413798772546:ekjmizm8vus#gsc.tab=0) - Custom google search.
