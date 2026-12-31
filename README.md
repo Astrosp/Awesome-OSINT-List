@@ -2510,6 +2510,7 @@ custom made google search engine for perticular fields
 - [FullHunt](https://fullhunt.io/) - Attack surface discovery and security assessment platform.
 - [Netlas](https://netlas.io/) - Search engine and data analysis platform for internet-connected assets.
 - [Cerast Intelligence](https://search.cerast-intelligence.com/) - Searchable archive of exposed panels and misconfigurations found across domains by continuous internet-wide scanning.
+- [Sumlator](https://sumlator.com/) - Free zero-login search engine for raw HTML, HTTP headers, DNS, reverse IP/ASN pivots, and 126.1M-domain Common Crawl backlinks across 6.6M+ websites.
 
 ### Reconnaissance & Enumeration
 
