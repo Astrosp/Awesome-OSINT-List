@@ -1521,6 +1521,7 @@ custom made google search engine for perticular fields
 ## Metadata & File Analysis
 
 - [ExifTool](https://exiftool.org/) - Platform-independent library and command-line application for reading, writing and editing meta information.
+- [Media AI Inspector](https://github.com/leechuichui/media-ai-inspector) - Offline CLI that reads EXIF dates and PNG text keys and flags possible C2PA markers in images and videos.
 - [Metadata2Go](https://www.metadata2go.com/) - Online metadata viewer and editor for various file types.
 - [MetadataRemover.ai](https://metadataremover.ai/) - Inspect, remove, edit and verify supported image metadata locally in the browser without uploading files or creating an account.
 - [Narqo](https://narqo.com/tools/photo-metadata) - View, edit or strip EXIF, GPS and camera data from photos in the browser; no upload and no account.
