@@ -739,6 +739,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [DarkTracer](https://darktracer.in/) - Comprehensive OSINT intelligence platform built for digital footprint audits, identity resolution, asset mapping, and breach scanning across India.
 - [defend.network](https://defend.network) - Free, no-login cyber threat intelligence with daily threat briefings and weekly vulnerability reports; every CVE cross-checked against NVD and the CISA KEV catalog, structured by threat type, industry, and severity.
 - [ICHI](https://ichi.global) - Free, source-transparent daily internet cyber-health barometer aggregating real-time telemetry, threat news, and signals from dozens of public feeds; directional outside-in view of internet-wide conditions, not an org-specific risk score.
+- [ResilientX Security Community](https://community.resilientx.com/cti) - Search IPs, domains, URLs and file hashes across 159 threat feeds, with a confidence score and the number of feeds reporting each one.
 - [ThreatCluster](https://threatcluster.io/) - Reporting from 20,000+ sources clustered into one record per incident, with every source that covered it; includes validated IOCs, CVE data and ransomware leak-site victims. Free API key, no card.
 - [Cyberthreat Real-Time Map](https://cybermap.kaspersky.com/) - Cyberthreat real-time attack map of the world.
 - [Live Cyber Attack Threat Map](https://www.checkpoint.com/ThreatPortal/livemap.html) - Live cyber threat map.
