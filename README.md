@@ -1070,6 +1070,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [RedditMetis](https://redditmetis.com/) - See statistics for your Reddit account.
 - [Search Reddit Comments by User](https://www.redditcommentsearch.com/) - Search through comments of a particular reddit user. Just enter the username and a search query.
 - [Pushshift API Guide](https://github.com/pushshift/api) - The pushshift.io Reddit API was designed and created by the /r/datasets mod team to help provide enhanced functionality and search capabilities for searching Reddit comments and submissions.
+- [UpvotePulse](https://upvotepulse.com/) - Read-only Reddit public data API, search, comments, author snapshots, private Atom feeds, webhooks, and hosted MCP server.
 
 <br>
 
