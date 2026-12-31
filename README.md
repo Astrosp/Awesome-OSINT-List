@@ -2094,6 +2094,7 @@ custom made google search engine for perticular fields
 - [Lanes](https://lanes.news/) - Compares how each side's press, and press from uninvolved countries, report the same events in eight conflicts, reading domestic outlets in their own languages, and labels claims as corroborated, disputed or single-source with links to the sources. Free, no account.
 - [WARNPOINT](https://warnpoint.com/) - Live global conflict map of incidents corroborated by two or more outlets, with country instability scores and travel advisories.
 - [War SITREP](https://warsitrep.com) - Live conflict map with a daily written brief for 13 regions, from open sources. Full map needs a free account; paid plans from $9.99/month.
+- [The Organism](https://aianyone.wtf/) - Free live map of reported armed conflict with satellite heat, broadcasting military aircraft and geolocated footage, from public sources.
 
 <br>
 
