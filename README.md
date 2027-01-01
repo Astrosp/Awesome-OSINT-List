@@ -1532,6 +1532,7 @@ custom made google search engine for perticular fields
 - [Metagoofil](https://github.com/laramies/metagoofil) - Metadata harvester from public documents.
 - [Mat2](https://0xacab.org/jvoisin/mat2) - Metadata removal tool for privacy.
 - [MetaClean](https://github.com/Moresyl/metaclean) - Open-source desktop tool for inspecting and removing metadata locally from images, PDFs, Office documents, and text files.
+- [LocalMetaClean Video Metadata Viewer](https://localmetaclean.com/video-metadata-viewer/) - Client-side MP4/MOV atom inspector checking GPS, device, and timestamp metadata locally in browser RAM without uploads.
 - [PDF Parser](https://blog.didierstevens.com/programs/pdf-tools/) - Analyze and parse PDF files for metadata and structure.
 - [Binwalk](https://github.com/ReFirmLabs/binwalk) - Firmware analysis tool for embedded file extraction.
 - [TrID](https://mark0.net/soft-trid-e.html) - File identifier based on binary signatures.
