@@ -2155,6 +2155,7 @@ custom made google search engine for perticular fields
 <br>
 
 [⇧ Top](#index)
+- [Determination Data Statutory Desk](https://determinationdata.com/statutory-desk/?sku=DD-LINTER-149&gate=certificate&src=gh-pr-awesome-osint-list) - Zero-upload counterparty statutory risk screen over 56,037 sealed public-record risk keys (US federal liens, debarment, OSHA/EPA/FDA enforcement, ERISA filings, UK insolvency, cross-border liens). Hit/no-hit probe; raw records licensed as one-time packs.
 
 ## Police / LE / Fed
 
