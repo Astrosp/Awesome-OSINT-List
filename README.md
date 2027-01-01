@@ -1530,6 +1530,7 @@ custom made google search engine for perticular fields
 - [Get-Metadata](https://www.get-metadata.com/) - Extract metadata from documents, images, videos.
 - [FOCA](https://github.com/ElevenPaths/FOCA) - Metadata analysis tool for documents and files.
 - [Metagoofil](https://github.com/laramies/metagoofil) - Metadata harvester from public documents.
+- [LocalMetaClean](https://localmetaclean.com/video-metadata-viewer/) - Client-side MP4/MOV/WebM atom inspector for checking GPS, encoder, and camera metadata locally in browser RAM without uploading files.
 - [Mat2](https://0xacab.org/jvoisin/mat2) - Metadata removal tool for privacy.
 - [MetaClean](https://github.com/Moresyl/metaclean) - Open-source desktop tool for inspecting and removing metadata locally from images, PDFs, Office documents, and text files.
 - [PDF Parser](https://blog.didierstevens.com/programs/pdf-tools/) - Analyze and parse PDF files for metadata and structure.
