@@ -1910,6 +1910,7 @@ custom made google search engine for perticular fields
 - [Map of Syrian Civil War](https://syria.liveuamap.com/) - Syrian civil war map.
 - [Windy](https://www.windy.com/-Webcams/webcams) - Wind map weather forecast.
 - [Gpx File Editor](https://gpx.studio/) - Gpx.studio is a free online GPX viewer and editor which allows visualize multiple traces, edit traces, edit waypoints and more.
+- [Timeline Visualizer](https://maptimelinevisualizer.com/) - Client-side browser tool for parsing on-device Google Maps Timeline JSON exports and reconstructing movement routes offline without uploading files.
 - [fgdc_gp_demos’s public fiddles](https://jsfiddle.net/user/fgdc_gp_demos/fiddles/) - Interactive geospatial mapping code samples and JSFiddle demos.
 - [KartaView](https://kartaview.org/map/) - Collect and share street level imagery from around the world to an open repository, available to everyone.
 - [Google Map Search Engine](https://cse.google.com/cse?cx=013991603413798772546:mofb1uoaebi) - Custom google search for google search.
