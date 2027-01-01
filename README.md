@@ -1685,6 +1685,7 @@ custom made google search engine for perticular fields
 - [favihash](https://www.favihash.com/) - Get the hash of a favicon to identify websites using the same. Works on both open web and dark web.
 - [FaviconDL](https://favicondl.com/) - List every favicon a website declares, with link tags, sizes and direct file URLs, and download them.
 - [domain digger](https://digger.tools/) - Find all dns recoreds, whois data, ssl/tls certificate history, subdomain and more.
+- [BulkTechStack DNS Inspector](https://github.com/HLong93/bulktechstack/tree/main/extensions/chrome-bulktechstack) - Checks public DNS records for the active tab’s hostname on request using Google Public DNS.
 - [dnslytics](https://dnslytics.com/) - Search for domain IPv4, IPv6 or Provider.
 - [dnstwist](https://dnstwist.it) - Scan phishing domain.
 - [SecurityTrails](https://securitytrails.com/) - Search for domain, IPs, keyword or Hostname.
