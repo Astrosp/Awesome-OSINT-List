@@ -920,6 +920,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [sherlockeye](https://www.sherlockeye.io) - Search for any email across 400+ sources in seconds.
 - [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Email — Instantly.
 - [Findemail.io](https://findemail.io/) - Find verified business and corporate email addresses for any company.
+- [bec-lookalike-mx-radar](https://github.com/kkhomej33-netizen/bec-lookalike-mx-radar) - Zero-dependency CLI auditing recursive SPF lookup limits, DMARC readiness, and active BEC lookalike MX domains via Cloudflare DoH.
 
 <br>
 
@@ -1053,6 +1054,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [youtubetranscript](https://youtubetranscript.com/) - Extremely fast free online service for converting YouTube videos to text. Not perfect quality, but quite acceptable and very fast.
 - [Voqusa](https://www.voqusa.com/) - Free web tool and Chrome extension that converts a public TikTok, YouTube Shorts or Instagram Reels link into a text transcript with timestamps; useful for quoting and archiving short-video claims.
 - [Who Sponsors](https://whosponsors.org/) - Shows which brands paid a YouTube channel, with the video and the moment each ad starts.
+- [yt-sponsor-link-watchdog](https://github.com/kkhomej33-netizen/yt-sponsor-link-watchdog) - Open-source CLI auditing YouTube sponsor videos for silent unlisting, removed brand domains, promo codes, and broken shortlinks.
 
 <br>
 
