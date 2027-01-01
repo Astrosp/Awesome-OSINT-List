@@ -1031,6 +1031,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Xquik](https://xquik.com/) - X (Twitter) data extraction platform for tweet search, user lookup, follower/following lists, engagement metrics, account monitoring, and trending topics. REST API with 40+ endpoints.
 - [Nitter Instances](https://github.com/zedeus/nitter/wiki/Instances) - List of alternative Twitter front-end instances for privacy.
 - [FollowerWonk](https://followerwonk.com/) - Twitter analytics tool to search bios and analyze followers.
+- [The Twitter API](https://thetwitterapi.com/) - Unofficial read-only API for public X (Twitter) posts, profiles, replies, followers and list members as JSON, with no X login. Free tier of 100 requests a month, paid plans.
 
 <br>
 
