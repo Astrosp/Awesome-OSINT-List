@@ -1164,6 +1164,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [toutatis](https://github.com/megadose/toutatis) - Extract information from Instagram accounts such as e-mails, phone numbers and more.
 - [Instagram Lookup by LurkAPI](https://lurkapi.com/free-tools/instagram-lookup) - View a public Instagram profile's bio, links, counts and 12 latest posts without logging in, and export the posts to CSV. Free, 5 tries a day without signup (a lookup uses two); runs on the paid LurkAPI API.
 - [iFollowTracker](https://www.ifollowtracker.com/) - Look up a public Instagram username to review visible recent follows, follower/following lists and unfollow changes without logging in to Instagram.
+- [ProfileViewer.app](https://profileviewer.app/) - View public Instagram profiles, Stories and Highlights by username without logging in, with an AI recap of a profile's first public posts.
 
 <br>
 
