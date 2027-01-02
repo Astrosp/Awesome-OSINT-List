@@ -817,6 +817,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 
 - [IDCrawl](https://www.idcrawl.com/) - People Search a friend, relative, yourself, or someone else you may know (US ONLY).
 - [WebMii](https://webmii.com/) - People search engine.
+- [HÜNT](https://huntshare.tech/?utm_source=awesome-osint-list&utm_medium=directory) - Professional people search across ~350 public sources with work-history and colleague-overlap checks, 300 free credits, no card.
 - [Free People Search](https://www.peoplefinder.com/) - Police Records, Background Checks, Social Media, Photos, Assets, Contact Information and Much More! (us only).
 - [fastpeoplesearch](https://fastpeoplesearch.com/) - Find a person by name, phone number, or street address.
 - [People Search](http://itools.com/search/people-search) - Use the best people search tools to find someone's contact information. Find a person's street address, phone number or email address.
