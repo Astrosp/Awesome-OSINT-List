@@ -642,6 +642,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [StegOnline](https://stegonline.georgeom.net/upload) - A web-based, enhanced and open-source port of StegSolve. Upload any image file, and the relevant options will be displayed.
 - [Tor2web](https://www.tor2web.org/) - Allows internet users to access Tor onion services through standard web browsers.
 - [TrickyBird](https://trickybird.com/) - Free web proxy allowing instant browsing without installing software or creating an account.
+- [How to Stay Safe](https://yuzhang-zhong.github.io/how-to-stay-safe/?lang=en) - Free handbook of 110 personal security actions, each rated by time, benefit and evidence grade.
 
 <br>
 
