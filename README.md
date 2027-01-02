@@ -1861,6 +1861,7 @@ custom made google search engine for perticular fields
 - [Zoopla](https://www.zoopla.co.uk/) - Find homes to buy or rent and check house prices.
 - [homemetry](https://homemetry.com/) - Homemetry is an all-in-one real estate information site that provides a comprehensive overview of homes for sale, apartments for rent, markets, trends and neighborhood insights to help you make the right decisions on exactly what, when and where to buy, sell or rent.
 - [Explore Canada’s Real Estate Market](https://www.remax.ca/find-real-estate) - Explore Canada's Real Estate Market.
+- [India Property Register](https://indiapropertyregister.com/) - Search Indian land records by village, plot number or holder name, with mutations, registered deeds and auctions.
 
 <br>
 
