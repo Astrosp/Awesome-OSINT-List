@@ -2389,6 +2389,7 @@ custom made google search engine for perticular fields
 - [Bellingcat's Online Investigation Toolkit](https://docs.google.com/spreadsheets/d/18rtqh8EG2q1xBo2cLNyhIDuK9jrPGwYr9DI2UncoqJQ/) - Comprehensive spreadsheet of OSINT tools.
 - [OSINT Combine](https://www.osintcombine.com/tools) - Collection of free OSINT tools and transforms.
 - [Start.me OSINT](https://start.me/p/DPYPMz/the-ultimate-osint-collection) - Curated OSINT bookmarks and resources.
+- [OTinstaller](https://github.com/OTInstaller/otinstaller) - Open-source command line that installs 66 OSINT tools, runs several against one target and merges their findings.
 
 ### Browser Extensions
 
